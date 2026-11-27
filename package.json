@@ -1,0 +1,7 @@
+{
+  "name": "fizz-fibs-payhip-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static demo page: a Payhip sales page build for a fictional printable party game, with its checks.",
+  "scripts": {}
+}

@@ -1,0 +1,31 @@
+{
+  "note": "Fictional store. Product keys, pixel IDs and the domain are placeholders in the formats Payhip, Meta, Google and TikTok use.",
+  "domain": "shop.littlefib.example",
+  "currency": "AUD",
+  "bonusFile": "fizz-fibs-bonus-invites-and-scores.pdf",
+  "products": {
+    "classic": { "key": "FzCl8", "name": "Fizz & Fibs: Classic edition", "price": 19, "files": ["fizz-fibs-classic.pdf", "fizz-fibs-bonus-invites-and-scores.pdf"] },
+    "hens": { "key": "FzHn4", "name": "Fizz & Fibs: Hens edition", "price": 24, "files": ["fizz-fibs-hens.pdf", "fizz-fibs-bonus-invites-and-scores.pdf"] }
+  },
+  "coupons": [
+    { "code": "FIBFRIENDS", "type": "percent", "amount": 10, "products": ["classic", "hens"], "expiry": "2027-01-31", "usageLimit": null },
+    { "code": "HENSNIGHT5", "type": "fixed", "amount": 5, "products": ["hens"], "expiry": "2027-03-31", "usageLimit": 200 },
+    { "code": "LAUNCHTEST", "type": "percent", "amount": 100, "products": ["classic", "hens"], "expiry": "2026-12-14", "usageLimit": 6, "deleteBeforeLaunch": true }
+  ],
+  "affiliates": { "commissionPct": { "classic": 20, "hens": 20 }, "cookieDays": 30, "payout": "You pay affiliates yourself each month from Payhip's affiliate sales report (PayPal)." },
+  "pixels": {
+    "meta": { "where": "Account > Settings > Advanced Settings > Meta pixel", "id": "104729561230897", "events": ["ViewContent", "InitiateCheckout", "Purchase"] },
+    "gtm": { "where": "Tag Manager install (custom domain required)", "id": "GTM-K7F2QX9" },
+    "tiktok": { "where": "TikTok pixel tag inside Tag Manager", "id": "D1FZFIBS0LITTLEFIBCO", "events": ["ViewContent", "InitiateCheckout", "Purchase"] }
+  },
+  "checkoutRedirect": null,
+  "pdfStamping": { "enabled": false, "clearTopMm": 26, "why": "Payhip stamps the buyer's email and purchase date at the top left of every page. Off by default here; if you want it, every sheet keeps a clear 26 mm band at the top." },
+  "downloadLimit": "Payhip default, raise it if buyers print from several devices",
+  "sections": [
+    { "id": "fzf-hero", "type": "Embed Code", "what": "Hero: headline, silent looping video, both buy buttons" },
+    { "id": "fzf-editions", "type": "Embed Code", "what": "How it plays, the two editions with their buy buttons, the free bonus" },
+    { "id": "native-video", "type": "Video (native)", "what": "Watch a round, with sound, from YouTube or Vimeo" },
+    { "id": "native-faq", "type": "FAQs (native)", "what": "Questions you will edit yourself in the store builder" },
+    { "id": "fzf-cta", "type": "Embed Code", "what": "Last call to buy and the sticky buy bar on phones" }
+  ]
+}

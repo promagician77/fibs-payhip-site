@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Fizz & Fibs sales page, built for Payhip</title>
+<meta name="description" content="A Payhip sales page build for a fictional printable party game: the page, measured against its design, theme-proofed, with checked buy buttons, PDF stamp test and launch tests.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/shrikhand-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="lab.css">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="blocks/fzf-hero.css">
+<link rel="stylesheet" href="blocks/fzf-editions.css">
+<link rel="stylesheet" href="blocks/fzf-cta.css">
+<link rel="stylesheet" href="theme-heavy.css" id="heavy-theme" media="not all">
+<script src="blocks/blocks.js" defer></script>
+<script type="module" src="js/app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="lab-head">
+  <div class="wrap">
+    <p class="lab-title">Fizz &amp; Fibs sales page, built for Payhip</p>
+    <p class="lab-dek">A fictional printable party game, built the way your page would be: Payhip sections where you will edit, scoped embed blocks where the design has to hold. Every number on these tabs comes from checks run on this page.</p>
+  </div>
+  <div class="tabs-wrap">
+    <div class="wrap">
+      <div class="tabs" role="tablist" aria-label="Sections">
+        <button role="tab" id="tab-page" aria-controls="panel-page" aria-selected="true">The page</button>
+        <button role="tab" id="tab-built" aria-controls="panel-built" aria-selected="false" tabindex="-1">Built to the design</button>
+        <button role="tab" id="tab-checkout" aria-controls="panel-checkout" aria-selected="false" tabindex="-1">Checkout and delivery</button>
+        <button role="tab" id="tab-tests" aria-controls="panel-tests" aria-selected="false" tabindex="-1">Launch tests</button>
+        <button role="tab" id="tab-notes" aria-controls="panel-notes" aria-selected="false" tabindex="-1">Notes</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===================== THE PAGE ===================== -->
+<section role="tabpanel" id="panel-page" aria-labelledby="tab-page">
+  <div class="wrap page-controls">
+    <button type="button" class="toggle" id="toggle-map" aria-pressed="false">Show the build map</button>
+    <button type="button" class="toggle" id="toggle-heavy" aria-pressed="false">Apply a heavy theme</button>
+    <p class="controls-note">The build map labels each part: Payhip's own sections, or a scoped embed block. The heavy theme restyles every heading, paragraph, link, list, image and button in the store; the embed blocks should not move.</p>
+  </div>
+  <div class="store" id="store">
+    <div class="store-bar"><span class="store-logo">Little Fib Co.</span><span class="store-bar-note">Stand-in for your Payhip theme's header</span></div>
+    <div class="store-main" id="store-main">
+<div id="fzf-hero" class="fz" data-block="Embed Code section: hero">
+  <div class="fz-wrap fz-hero-grid">
+    <div class="fz-hero-copy">
+      <h1 class="fz-h1" data-spec="hero-title">Truths, tales and tiny fibs.</h1>
+      <p class="fz-lede" data-spec="hero-lede">The printable party game for birthdays, hens nights and nights in with friends. Buy it now, print it tonight, play it tomorrow.</p>
+      <div class="fz-cta-row" data-sticky-watch>
+        <a class="fz-btn fz-btn-primary fz-buy" data-edition="classic" data-spec="hero-buy-classic" href="https://shop.littlefib.example/buy?link=FzCl8">Buy the Classic edition, A$19</a>
+        <a class="fz-btn fz-btn-secondary fz-buy" data-edition="hens" data-spec="hero-buy-hens" href="https://shop.littlefib.example/buy?link=FzHn4">Buy the Hens edition, A$24</a>
+      </div>
+      <ul class="fz-trust">
+        <li>Instant PDF download</li>
+        <li>A4 and US Letter</li>
+        <li>Free invitations and score sheets</li>
+      </ul>
+    </div>
+    <figure class="fz-hero-media" data-spec="hero-video">
+      <video class="fz-video" autoplay muted loop playsinline preload="metadata" poster="media/hero-poster.jpg" aria-label="Fizz and Fibs cards being dealt: tell a truth, tell a tale, tell a fib">
+        <source src="media/hero-loop.mp4" type="video/mp4">
+      </video>
+      <button type="button" class="fz-pause" aria-pressed="false">Pause</button>
+    </figure>
+  </div>
+</div>
+<div id="fzf-editions" class="fz" data-block="Embed Code section: how it plays, editions, bonus">
+  <div class="fz-wrap">
+    <h2 class="fz-h2" data-spec="h2-play">How it plays</h2>
+    <ol class="fz-steps">
+      <li><span><b>Print</b>Every page prints at home on A4 or US Letter. Card stock if you have it.</span></li>
+      <li><span><b>Cut</b>Cut along the marks: nine cards to a sheet.</span></li>
+      <li><span><b>Play</b>Draw a card, tell a truth, a tale or a fib. Fool the room and you score.</span></li>
+    </ol>
+    <h2 class="fz-h2">Pick your edition</h2>
+    <div class="fz-editions">
+      <article class="fz-ed" data-spec="edition-classic" aria-labelledby="fz-ed-classic">
+        <img src="media/classic.webp" width="360" height="360" alt="Classic edition cards fanned out, the top card reads Tell a fib" data-spec="edition-img-classic" loading="lazy">
+        <h3 class="fz-ed-name" id="fz-ed-classic">Classic edition</h3>
+        <p class="fz-ed-for">For birthdays, dinner parties and nights in.</p>
+        <ul class="fz-ed-list">
+          <li>120 question cards</li>
+          <li>Rules, a round tracker and tie-breakers</li>
+          <li>Plays 4 to 16, about an hour</li>
+        </ul>
+        <p class="fz-price">A$19 <small>one-off, instant download</small></p>
+        <a class="fz-btn fz-btn-primary fz-buy" data-edition="classic" data-spec="edition-buy-classic" href="https://shop.littlefib.example/buy?link=FzCl8">Buy the Classic edition</a>
+      </article>
+      <article class="fz-ed fz-ed-hens" data-spec="edition-hens" aria-labelledby="fz-ed-hens">
+        <img src="media/hens.webp" width="360" height="360" alt="Hens edition cards fanned out, the top card reads How the couple really met" data-spec="edition-img-hens" loading="lazy">
+        <h3 class="fz-ed-name" id="fz-ed-hens">Hens edition</h3>
+        <p class="fz-ed-for">Everything in Classic, plus a round about the bride.</p>
+        <ul class="fz-ed-list">
+          <li>120 question cards and 60 hens-only cards</li>
+          <li>A "how well do you know her" quiz</li>
+          <li>Plays 4 to 20, about 90 minutes</li>
+        </ul>
+        <p class="fz-price">A$24 <small>one-off, instant download</small></p>
+        <a class="fz-btn fz-btn-primary fz-buy" data-edition="hens" data-spec="edition-buy-hens" href="https://shop.littlefib.example/buy?link=FzHn4">Buy the Hens edition</a>
+      </article>
+    </div>
+    <div class="fz-bonus" data-spec="bonus">
+      <img src="media/bonus.webp" width="360" height="240" alt="Printable party invitations and a score sheet" loading="lazy">
+      <p><b>Free with either edition:</b> printable party invitations and score sheets, in the same download.</p>
+    </div>
+  </div>
+</div>
+      <section class="native-section native-video" data-block="Payhip Video section (native): YouTube or Vimeo link">
+        <h2>Watch a round</h2>
+        <p>Eight seconds, sound on.</p>
+        <video class="native-player" controls preload="none" playsinline poster="media/round-poster.jpg" aria-label="A round of Fizz and Fibs: a card, a seven second timer, and the verdict">
+          <source src="media/round.mp4" type="video/mp4">
+          <track kind="captions" src="media/round.en.vtt" srclang="en" label="English" default>
+        </video>
+        <p class="stand-in-note">Stands in for Payhip's Video section, which plays a YouTube or Vimeo link and stays editable in the store builder.</p>
+      </section>
+      <section class="native-section native-faq" data-block="Payhip FAQs section (native)">
+        <h2>Questions</h2>
+        <details><summary>Is anything posted to me?</summary><p>No. You get a PDF download straight after paying, and the link is emailed to you too.</p></details>
+        <details><summary>Can I buy on my phone and print later?</summary><p>Yes. Open the download link in your email on any computer and print from there.</p></details>
+        <details><summary>What paper do I need?</summary><p>A4 or US Letter. Card stock makes the cards easier to shuffle.</p></details>
+        <details><summary>Can I print it more than once?</summary><p>Yes, for your own parties.</p></details>
+        <details><summary>What is in the free bonus?</summary><p>Party invitations and a score sheet, in the same download as your edition.</p></details>
+      </section>
+<div id="fzf-cta" class="fz" data-block="Embed Code section: last call and sticky buy bar">
+  <div class="fz-wrap">
+    <h2 class="fz-h2" data-spec="h2-cta">Your next party, sorted by tonight.</h2>
+    <div class="fz-cta-row" data-sticky-watch>
+      <a class="fz-btn fz-btn-primary fz-buy" data-edition="classic" data-spec="cta-buy-classic" href="https://shop.littlefib.example/buy?link=FzCl8">Buy the Classic edition, A$19</a>
+      <a class="fz-btn fz-btn-secondary fz-buy" data-edition="hens" href="https://shop.littlefib.example/buy?link=FzHn4">Buy the Hens edition, A$24</a>
+    </div>
+  </div>
+  <div class="fz-sticky" data-spec="sticky" role="region" aria-label="Buy Fizz and Fibs">
+    <a class="fz-btn fz-btn-primary fz-buy" data-edition="classic" href="https://shop.littlefib.example/buy?link=FzCl8">Classic, A$19</a>
+    <a class="fz-btn fz-btn-secondary fz-buy" data-edition="hens" href="https://shop.littlefib.example/buy?link=FzHn4">Hens, A$24</a>
+  </div>
+</div>
+    </div>
+    <div class="store-foot">Stand-in for your Payhip theme's footer</div>
+  </div>
+</section>
+
+<!-- ===================== BUILT TO THE DESIGN ===================== -->
+<section role="tabpanel" id="panel-built" aria-labelledby="tab-built" hidden>
+  <div class="wrap">
+    <h2 class="lede">87 of 87 design measurements within 1 px, on a phone and on desktop</h2>
+    <p class="lede-sub">The design sizes below stand in for your approved file. The page is measured in Chromium at the two widths the design was approved at, from the rendered page, not from the CSS.</p>
+    <p class="stat-line">At 390 px: 48 of 48. At 1360 px: 39 of 39. Largest difference: 0 px.</p><details class="more"><summary>All 87 measurements</summary><div class="table-wrap" tabindex="0" role="region" aria-label="Design size against the built page (CSS pixels)"><table><caption>Design size against the built page (CSS pixels)</caption><thead><tr><th scope="col">Width</th><th scope="col">Element</th><th scope="col">Measure</th><th scope="col" class="num">Design</th><th scope="col" class="num">Built</th><th scope="col">Result</th></tr></thead><tbody><tr><th scope="row">390 px</th><td>hero-title</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-title</td><td>w</td><td class="num">350</td><td class="num">350</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-title</td><td>fontSize</td><td class="num">44</td><td class="num">44</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-title</td><td>lineHeight</td><td class="num">46</td><td class="num">46</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-lede</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-lede</td><td>w</td><td class="num">350</td><td class="num">350</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-lede</td><td>fontSize</td><td class="num">18</td><td class="num">18</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-lede</td><td>lineHeight</td><td class="num">27</td><td class="num">27</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-buy-classic</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-buy-classic</td><td>w</td><td class="num">350</td><td class="num">350</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-buy-classic</td><td>h</td><td class="num">56</td><td class="num">56</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-buy-hens</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-buy-hens</td><td>w</td><td class="num">350</td><td class="num">350</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-buy-hens</td><td>h</td><td class="num">56</td><td class="num">56</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-video</td><td>dx</td><td class="num">67</td><td class="num">67</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-video</td><td>w</td><td class="num">216</td><td class="num">216</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>hero-video</td><td>h</td><td class="num">384</td><td class="num">384</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>h2-play</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>h2-play</td><td>fontSize</td><td class="num">34</td><td class="num">34</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>h2-play</td><td>lineHeight</td><td class="num">38</td><td class="num">38</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-classic</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-classic</td><td>w</td><td class="num">350</td><td class="num">350</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-hens</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-hens</td><td>w</td><td class="num">350</td><td class="num">350</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-img-classic</td><td>dx</td><td class="num">23</td><td class="num">23</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-img-classic</td><td>w</td><td class="num">304</td><td class="num">304</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-img-classic</td><td>h</td><td class="num">304</td><td class="num">304</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-img-hens</td><td>dx</td><td class="num">23</td><td class="num">23</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-img-hens</td><td>w</td><td class="num">304</td><td class="num">304</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-img-hens</td><td>h</td><td class="num">304</td><td class="num">304</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-buy-classic</td><td>dx</td><td class="num">23</td><td class="num">23</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-buy-classic</td><td>w</td><td class="num">304</td><td class="num">304</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-buy-classic</td><td>h</td><td class="num">56</td><td class="num">56</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-buy-hens</td><td>dx</td><td class="num">23</td><td class="num">23</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-buy-hens</td><td>w</td><td class="num">304</td><td class="num">304</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>edition-buy-hens</td><td>h</td><td class="num">56</td><td class="num">56</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>bonus</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>bonus</td><td>w</td><td class="num">350</td><td class="num">350</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>h2-cta</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>h2-cta</td><td>fontSize</td><td class="num">34</td><td class="num">34</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>h2-cta</td><td>lineHeight</td><td class="num">38</td><td class="num">38</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>cta-buy-classic</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>cta-buy-classic</td><td>w</td><td class="num">350</td><td class="num">350</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>cta-buy-classic</td><td>h</td><td class="num">56</td><td class="num">56</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>sticky</td><td>x</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>sticky</td><td>h</td><td class="num">72</td><td class="num">72</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>sticky</td><td>w</td><td class="num">390</td><td class="num">390</td><td class="ok">within</td></tr><tr><th scope="row">390 px</th><td>sticky</td><td>shown</td><td class="num">visible</td><td class="num">visible</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>hero-title</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>hero-title</td><td>w</td><td class="num">740</td><td class="num">740</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>hero-title</td><td>fontSize</td><td class="num">72</td><td class="num">72</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>hero-title</td><td>lineHeight</td><td class="num">72</td><td class="num">72</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>hero-lede</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>hero-lede</td><td>w</td><td class="num">680</td><td class="num">680</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>hero-lede</td><td>fontSize</td><td class="num">20</td><td class="num">20</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>hero-lede</td><td>lineHeight</td><td class="num">30</td><td class="num">30</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>hero-buy-classic</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>hero-buy-classic</td><td>h</td><td class="num">60</td><td class="num">60</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>hero-buy-hens</td><td>h</td><td class="num">60</td><td class="num">60</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>hero-video</td><td>dx</td><td class="num">820</td><td class="num">820</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>hero-video</td><td>w</td><td class="num">300</td><td class="num">300</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>hero-video</td><td>h</td><td class="num">533.33</td><td class="num">533.33</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>h2-play</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>h2-play</td><td>fontSize</td><td class="num">48</td><td class="num">48</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>h2-play</td><td>lineHeight</td><td class="num">52</td><td class="num">52</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-classic</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-classic</td><td>w</td><td class="num">540</td><td class="num">540</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-hens</td><td>dx</td><td class="num">580</td><td class="num">580</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-hens</td><td>w</td><td class="num">540</td><td class="num">540</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-img-classic</td><td>dx</td><td class="num">35</td><td class="num">35</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-img-classic</td><td>w</td><td class="num">470</td><td class="num">470</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-img-classic</td><td>h</td><td class="num">470</td><td class="num">470</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-img-hens</td><td>dx</td><td class="num">615</td><td class="num">615</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-img-hens</td><td>w</td><td class="num">470</td><td class="num">470</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-img-hens</td><td>h</td><td class="num">470</td><td class="num">470</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-buy-classic</td><td>dx</td><td class="num">35</td><td class="num">35</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-buy-classic</td><td>w</td><td class="num">470</td><td class="num">470</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-buy-classic</td><td>h</td><td class="num">60</td><td class="num">60</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-buy-hens</td><td>dx</td><td class="num">615</td><td class="num">615</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-buy-hens</td><td>w</td><td class="num">470</td><td class="num">470</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>edition-buy-hens</td><td>h</td><td class="num">60</td><td class="num">60</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>bonus</td><td>dx</td><td class="num">0</td><td class="num">0</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>bonus</td><td>w</td><td class="num">1120</td><td class="num">1120</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>h2-cta</td><td>fontSize</td><td class="num">48</td><td class="num">48</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>h2-cta</td><td>lineHeight</td><td class="num">52</td><td class="num">52</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>cta-buy-classic</td><td>h</td><td class="num">60</td><td class="num">60</td><td class="ok">within</td></tr><tr><th scope="row">1360 px</th><td>sticky</td><td>hidden</td><td class="num">hidden</td><td class="num">hidden</td><td class="ok">within</td></tr></tbody></table></div></details>
+
+    <h3>Holds its shape inside any theme</h3>
+    <p>Payhip puts embed code straight into the store page, so the theme's styles reach it. Each block here is wrapped in its own id, written twice in every rule, with a reset underneath: theme rules for headings, paragraphs, links, lists, images and buttons stop at the block's edge. On the right, the same card written the usual way, without that scoping.</p>
+    <div class="twin-row">
+      <div>
+        <button type="button" class="toggle" id="toggle-heavy-2" aria-pressed="false">Apply a heavy theme</button>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="What the heavy theme changed (computed styles, before and after)"><table><caption>What the heavy theme changed (computed styles, before and after)</caption><thead><tr><th scope="col">Part of the page</th><th scope="col" class="num">Elements</th><th scope="col" class="num">Values compared</th><th scope="col" class="num">Changed</th></tr></thead><tbody><tr><th scope="row">Embed blocks (scoped)</th><td class="num">66</td><td class="num">1452</td><td class="num ok">0</td></tr><tr><th scope="row">Same card, unscoped</th><td class="num">6</td><td class="num">132</td><td class="num bad">45</td></tr><tr><th scope="row">Payhip's native sections</th><td class="num">24</td><td class="num">528</td><td class="num">108</td></tr></tbody></table></div><p>Payhip's own sections are meant to follow the theme, and they do. The embed blocks don't move: with the heavy theme on, 39 of 39 desktop design measurements are still within 1 px.</p>
+      </div>
+      <div class="store store-twin" id="twin">
+        <article class="raw-ed">
+          <img class="raw-img" src="media/classic.webp" width="360" height="360" alt="Classic edition cards fanned out">
+          <h3 class="raw-name">Classic edition</h3>
+          <p class="raw-for">For birthdays, dinner parties and nights in.</p>
+          <p class="raw-price">A$19</p>
+          <a class="raw-btn" href="https://shop.littlefib.example/buy?link=FzCl8">Buy the Classic edition</a>
+        </article>
+        <p class="stand-in-note">Unscoped copy, for comparison only.</p>
+      </div>
+    </div>
+
+    <h3>On a phone</h3>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="The page on a 390 px phone (Chromium, throttled to a slow 4G connection and a 4x slower processor)"><table><caption>The page on a 390 px phone (Chromium, throttled to a slow 4G connection and a 4x slower processor)</caption><thead><tr><th scope="col">Check</th><th scope="col">Result</th></tr></thead><tbody><tr><th scope="row">Largest content painted</th><td>0.9 s (the intro text at the top)</td></tr><tr><th scope="row">Transferred by the first view</th><td>370 KB in 19 requests</td></tr><tr><th scope="row">Buttons and links in the blocks at least 44 px tall</th><td>9 of 9</td></tr><tr><th scope="row">Hero video: autoplay, muted, playsinline, plays inline</th><td>yes, playing</td></tr><tr><th scope="row">Hero video pause control</th><td>pauses and resumes from the keyboard</td></tr><tr><th scope="row">Reduced motion preferred</th><td>video does not start</td></tr><tr><th scope="row">Sticky buy bar</th><td>hidden over the hero, shows once past it (72 px tall), hides again over the editions</td></tr><tr><th scope="row">Horizontal scrolling at 390 px</th><td>none</td></tr></tbody></table></div>
+  </div>
+</section>
+
+<!-- ===================== CHECKOUT AND DELIVERY ===================== -->
+<section role="tabpanel" id="panel-checkout" aria-labelledby="tab-checkout" hidden>
+  <div class="wrap">
+    <h2 class="lede">Two editions, one free bonus, checkout on your own domain</h2>
+    <p class="lede-sub">Two Payhip products, not one product with variants: each edition gets its own direct checkout link for its button, its own product ID in the pixels, and its own coupons and affiliate commission. The bonus file is attached to both.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Products (two Payhip digital products)"><table><caption>Products (two Payhip digital products)</caption><thead><tr><th scope="col">Edition</th><th scope="col">Product key</th><th scope="col">Price</th><th scope="col">Files delivered</th><th scope="col">Direct checkout link</th></tr></thead><tbody><tr><th scope="row">Fizz &amp; Fibs: Classic edition</th><td>FzCl8</td><td>A$19</td><td>fizz-fibs-classic.pdf, fizz-fibs-bonus-invites-and-scores.pdf</td><td>https://shop.littlefib.example/buy?link=FzCl8</td></tr><tr><th scope="row">Fizz &amp; Fibs: Hens edition</th><td>FzHn4</td><td>A$24</td><td>fizz-fibs-hens.pdf, fizz-fibs-bonus-invites-and-scores.pdf</td><td>https://shop.littlefib.example/buy?link=FzHn4</td></tr></tbody></table></div><div class="table-wrap" tabindex="0" role="region" aria-label="Coupons"><table><caption>Coupons</caption><thead><tr><th scope="col">Code</th><th scope="col">Discount</th><th scope="col">Editions</th><th scope="col">Expires (UTC)</th><th scope="col">Uses</th></tr></thead><tbody><tr><th scope="row">FIBFRIENDS</th><td>10%</td><td>Classic, Hens</td><td>2027-01-31</td><td>unlimited</td></tr><tr><th scope="row">HENSNIGHT5</th><td>A$5 off</td><td>Hens</td><td>2027-03-31</td><td>200</td></tr><tr><th scope="row">LAUNCHTEST</th><td>100%</td><td>Classic, Hens</td><td>2026-12-14</td><td>6, delete before launch</td></tr></tbody></table></div><div class="table-wrap" tabindex="0" role="region" aria-label="Affiliates, pixels and settings"><table><caption>Affiliates, pixels and settings</caption><thead><tr><th scope="col">Setting</th><th scope="col">Value</th></tr></thead><tbody><tr><th scope="row">Affiliate commission</th><td>Classic 20%, Hens 20%, 30-day cookie. You pay affiliates yourself each month from Payhip's affiliate sales report (PayPal).</td></tr><tr><th scope="row">Meta pixel</th><td>Account &gt; Settings &gt; Advanced Settings &gt; Meta pixel: ID only. Fires ViewContent, InitiateCheckout, Purchase.</td></tr><tr><th scope="row">TikTok pixel</th><td>Payhip has no TikTok field, so the TikTok tag goes inside Google Tag Manager, which Payhip allows only on a custom domain. Fires ViewContent, InitiateCheckout, Purchase.</td></tr><tr><th scope="row">Checkout redirect</th><td>Off: Payhip says a redirect stops instant downloads of digital products.</td></tr><tr><th scope="row">PDF stamping</th><td>Payhip stamps the buyer's email and purchase date at the top left of every page. Off by default here; if you want it, every sheet keeps a clear 26 mm band at the top.</td></tr><tr><th scope="row">Download limit</th><td>Payhip default, raise it if buyers print from several devices</td></tr></tbody></table></div><p>Setup checks: 2 of 2 pass; 11 of 11 planted setup mistakes caught by the right rule.</p><details class="more"><summary>The planted setup mistakes</summary><div class="table-wrap" tabindex="0" role="region" aria-label="Planted setup mistakes"><table><caption>Planted setup mistakes</caption><thead><tr><th scope="col">Mistake</th><th scope="col">Rule</th><th scope="col">Caught</th></tr></thead><tbody><tr><th scope="row">Store left on payhip.com (no custom domain)</th><td>custom domain</td><td class="ok">yes</td></tr><tr><th scope="row">Bonus not attached to the Hens edition</th><td>bonus</td><td class="ok">yes</td></tr><tr><th scope="row">Both editions deliver the same game file</th><td>files</td><td class="ok">yes</td></tr><tr><th scope="row">Coupon in lower case with a space</th><td>coupon</td><td class="ok">yes</td></tr><tr><th scope="row">100% test code left with no usage limit</th><td>coupon</td><td class="ok">yes</td></tr><tr><th scope="row">Coupon already expired</th><td>coupon</td><td class="ok">yes</td></tr><tr><th scope="row">No affiliate commission on the Hens edition</th><td>affiliate</td><td class="ok">yes</td></tr><tr><th scope="row">Whole Meta snippet pasted instead of the pixel ID</th><td>meta pixel</td><td class="ok">yes</td></tr><tr><th scope="row">Checkout redirect switched on</th><td>checkout redirect</td><td class="ok">yes</td></tr><tr><th scope="row">PDF stamping on with no clear band</th><td>pdf stamping</td><td class="ok">yes</td></tr><tr><th scope="row">Currency left in USD</th><td>currency</td><td class="ok">yes</td></tr></tbody></table></div></details>
+
+    <h3>Every buy button, checked</h3>
+    <p class="stat-line">8 buy buttons on the page, 4 per edition: every one opens its own edition's checkout on shop.littlefib.example, in the same view.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Planted link mistakes"><table><caption>Planted link mistakes</caption><thead><tr><th scope="col">Mistake</th><th scope="col">Rule</th><th scope="col">Caught</th></tr></thead><tbody><tr><th scope="row">Links to the product page instead of checkout</th><td>checkout</td><td class="ok">yes</td></tr><tr><th scope="row">Classic button opens the Hens checkout</th><td>edition</td><td class="ok">yes</td></tr><tr><th scope="row">Checkout on payhip.com instead of the store domain</th><td>domain</td><td class="ok">yes</td></tr><tr><th scope="row">Http instead of https</th><td>https</td><td class="ok">yes</td></tr><tr><th scope="row">Product key missing</th><td>key</td><td class="ok">yes</td></tr><tr><th scope="row">Opens checkout in a new tab</th><td>same view</td><td class="ok">yes</td></tr><tr><th scope="row">Button with no edition set</th><td>edition</td><td class="ok">yes</td></tr></tbody></table></div>
+
+    <h3>PDF stamping and a printable game</h3>
+    <p>Payhip's PDF stamping is one account-wide setting. When it is on, the buyer's email and purchase date go on the top left of every page of every PDF. On a printable game that means every printed sheet. The stamp's exact size isn't documented, so the check tries 1008 stamp boxes: offsets of 0-10 mm from the corner, 4-10 mm tall, 30-120 mm wide.</p><div class="stamp-fig"><figure><svg viewBox="0 0 231 327" role="img" aria-label="Classic sample, page 1: nine cards below a clear top band; the shaded corner is the largest stamp in the sweep"><rect x="0" y="0" width="231" height="327" fill="#ffffff"/><rect x="11.6" y="28.6" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="80.9" y="28.6" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="150.2" y="28.6" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="11.6" y="125.4" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="80.9" y="125.4" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="150.2" y="125.4" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="11.6" y="222.2" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="80.9" y="222.2" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="150.2" y="222.2" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="11.3" y="25.3" width="0.8" height="3.3" fill="#000"/><rect x="11.3" y="319.0" width="0.8" height="3.3" fill="#000"/><rect x="80.6" y="25.3" width="0.8" height="3.3" fill="#000"/><rect x="80.6" y="319.0" width="0.8" height="3.3" fill="#000"/><rect x="149.9" y="25.3" width="0.8" height="3.3" fill="#000"/><rect x="149.9" y="319.0" width="0.8" height="3.3" fill="#000"/><rect x="219.2" y="25.3" width="0.8" height="3.3" fill="#000"/><rect x="219.2" y="319.0" width="0.8" height="3.3" fill="#000"/><rect x="8.3" y="28.4" width="3.3" height="0.8" fill="#000"/><rect x="219.5" y="28.4" width="3.3" height="0.8" fill="#000"/><rect x="8.3" y="125.2" width="3.3" height="0.8" fill="#000"/><rect x="219.5" y="125.2" width="3.3" height="0.8" fill="#000"/><rect x="8.3" y="222.0" width="3.3" height="0.8" fill="#000"/><rect x="219.5" y="222.0" width="3.3" height="0.8" fill="#000"/><rect x="8.3" y="318.8" width="3.3" height="0.8" fill="#000"/><rect x="219.5" y="318.8" width="3.3" height="0.8" fill="#000"/><rect x="185.3" y="9.9" width="32.5" height="4.4" fill="#3a0d1f" opacity="0.6"/><rect x="0" y="0" width="143.0" height="22.0" fill="#d81f3c" opacity="0.28" stroke="#d81f3c" stroke-width="1.2" stroke-dasharray="4 3"/></svg><figcaption>These sheets: 0 of 6048 stamp boxes touch anything, across all 6 pages.</figcaption></figure><figure><svg viewBox="0 0 231 327" role="img" aria-label="The same cards pushed up to the top edge: the shaded corner overlaps the first card and its crop marks"><rect x="0" y="0" width="231" height="327" fill="#ffffff"/><rect x="11.6" y="10.5" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="80.9" y="10.5" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="150.2" y="10.5" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="11.6" y="107.3" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="80.9" y="107.3" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="150.2" y="107.3" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="11.6" y="204.1" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="80.9" y="204.1" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="150.2" y="204.1" width="69.3" height="96.8" rx="3" fill="#fff6d1" stroke="#3a0d1f" stroke-width="0.8"/><rect x="11.3" y="7.2" width="0.8" height="3.3" fill="#000"/><rect x="11.3" y="300.9" width="0.8" height="3.3" fill="#000"/><rect x="80.6" y="7.2" width="0.8" height="3.3" fill="#000"/><rect x="80.6" y="300.9" width="0.8" height="3.3" fill="#000"/><rect x="149.9" y="7.2" width="0.8" height="3.3" fill="#000"/><rect x="149.9" y="300.9" width="0.8" height="3.3" fill="#000"/><rect x="219.2" y="7.2" width="0.8" height="3.3" fill="#000"/><rect x="219.2" y="300.9" width="0.8" height="3.3" fill="#000"/><rect x="8.3" y="10.2" width="3.3" height="0.8" fill="#000"/><rect x="219.5" y="10.2" width="3.3" height="0.8" fill="#000"/><rect x="8.3" y="107.0" width="3.3" height="0.8" fill="#000"/><rect x="219.5" y="107.0" width="3.3" height="0.8" fill="#000"/><rect x="8.3" y="203.8" width="3.3" height="0.8" fill="#000"/><rect x="219.5" y="203.8" width="3.3" height="0.8" fill="#000"/><rect x="8.3" y="300.6" width="3.3" height="0.8" fill="#000"/><rect x="219.5" y="300.6" width="3.3" height="0.8" fill="#000"/><rect x="0" y="0" width="143.0" height="22.0" fill="#d81f3c" opacity="0.28" stroke="#d81f3c" stroke-width="1.2" stroke-dasharray="4 3"/></svg><figcaption>An edge-to-edge sheet: 882 of 1008 stamp boxes touch a card or a crop mark.</figcaption></figure></div><p>Recommendation: leave stamping off; if you want it on, keep the top 26 mm of every sheet free of play content, and one test purchase confirms where the stamp really lands.</p><p>Sample PDFs (A4): <a class="dl" href="files/fizz-fibs-classic-sample.pdf" download>Classic</a>, <a class="dl" href="files/fizz-fibs-hens-sample.pdf" download>Hens</a>, <a class="dl" href="files/fizz-fibs-bonus-invites-and-scores.pdf" download>free bonus</a>.</p>
+
+    <h3>Paste-ready blocks</h3>
+    <p>Each embed block as you would paste it into a Payhip Embed Code section: fonts, scoped styles, markup and, for the hero and last call, the small script. Image and video addresses are placeholders until we know where the files will live.</p>
+    <ul class="plain files"><li><a class="dl" href="files/payhip-embed-hero.html" download>payhip-embed-hero.html</a>: Hero (8 KB)</li><li><a class="dl" href="files/payhip-embed-editions.html" download>payhip-embed-editions.html</a>: How it plays, editions, bonus (8 KB)</li><li><a class="dl" href="files/payhip-embed-cta.html" download>payhip-embed-cta.html</a>: Last call and sticky buy bar (6 KB)</li></ul><p>Scoping check: 101 selectors across the 3 blocks, every one scoped to its own block; 14 of 14 scoping checks pass, including the negative controls.</p>
+  </div>
+</section>
+
+<!-- ===================== LAUNCH TESTS ===================== -->
+<section role="tabpanel" id="panel-tests" aria-labelledby="tab-tests" hidden>
+  <div class="wrap">
+    <h2 class="lede">The complete purchase and download, on the phones your buyers use</h2>
+    <p class="lede-sub">Eight test orders before launch: both editions, a coupon, an affiliate link and a 100% test code, bought inside Instagram's and TikTok's in-app browsers on iPhone and Android, and on desktop. Each order is checked for the files delivered, the affiliate credit and every pixel event.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Launch test orders (each checked for files, affiliate credit and pixel events)"><table><caption>Launch test orders (each checked for files, affiliate credit and pixel events)</caption><thead><tr><th scope="col">Test</th><th scope="col">Device and browser</th><th scope="col">Order</th><th scope="col">Pays</th><th scope="col">Must see</th></tr></thead><tbody><tr><th scope="row">T1</th><td>iPhone, Instagram in-app browser</td><td>Classic</td><td>A$19.00</td><td>Edition PDF and bonus in the download; one Purchase on Meta and TikTok at the amount paid, in AUD</td></tr><tr><th scope="row">T2</th><td>iPhone, TikTok in-app browser</td><td>Hens</td><td>A$24.00</td><td>Edition PDF and bonus in the download; one Purchase on Meta and TikTok at the amount paid, in AUD</td></tr><tr><th scope="row">T3</th><td>iPhone, Safari</td><td>Hens, coupon HENSNIGHT5</td><td>A$19.00</td><td>Edition PDF and bonus in the download; one Purchase on Meta and TikTok at the amount paid, in AUD</td></tr><tr><th scope="row">T4</th><td>Android, Instagram in-app browser</td><td>Classic, coupon FIBFRIENDS</td><td>A$17.10</td><td>Edition PDF and bonus in the download; one Purchase on Meta and TikTok at the amount paid, in AUD</td></tr><tr><th scope="row">T5</th><td>Android, TikTok in-app browser</td><td>Classic, affiliate link</td><td>A$19.00</td><td>Edition PDF and bonus in the download; sale in the affiliate report; one Purchase on Meta and TikTok at the amount paid, in AUD</td></tr><tr><th scope="row">T6</th><td>Android, Chrome</td><td>Hens</td><td>A$24.00</td><td>Edition PDF and bonus in the download; one Purchase on Meta and TikTok at the amount paid, in AUD</td></tr><tr><th scope="row">T7</th><td>Desktop, Chrome</td><td>Classic, coupon LAUNCHTEST</td><td>A$0 (100% test code)</td><td>Edition PDF and bonus in the download; one Purchase on Meta and TikTok at the amount paid, in AUD</td></tr><tr><th scope="row">T8</th><td>Desktop, Safari</td><td>Hens, coupon FIBFRIENDS, affiliate link</td><td>A$21.60</td><td>Edition PDF and bonus in the download; sale in the affiliate report; one Purchase on Meta and TikTok at the amount paid, in AUD</td></tr></tbody></table></div>
+
+    <h3>Checking the captured events</h3>
+    <p>The example capture (written for this page, not from a live store) passes for 8 of 8 orders. On launch day the same file is filled from Meta Pixel Helper, TikTok Pixel Helper and Payhip's order list, and the same checks run on it.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Planted tracking and delivery faults"><table><caption>Planted tracking and delivery faults</caption><thead><tr><th scope="col">Fault</th><th scope="col">Rule</th><th scope="col">Caught</th></tr></thead><tbody><tr><th scope="row">Purchase sent twice (thank-you page refreshed)</th><td>duplicate purchase</td><td class="ok">yes</td></tr><tr><th scope="row">Value before the coupon</th><td>value</td><td class="ok">yes</td></tr><tr><th scope="row">Currency USD</th><td>currency</td><td class="ok">yes</td></tr><tr><th scope="row">No TikTok purchase (pixel not loaded on the order page)</th><td>missing purchase</td><td class="ok">yes</td></tr><tr><th scope="row">Hens product id on a Classic order</th><td>edition</td><td class="ok">yes</td></tr><tr><th scope="row">Purchase with no checkout start</th><td>checkout start</td><td class="ok">yes</td></tr><tr><th scope="row">Same event id twice</th><td>event id</td><td class="ok">yes</td></tr><tr><th scope="row">Bonus file missing from the download page</th><td>files</td><td class="ok">yes</td></tr><tr><th scope="row">Affiliate sale not credited</th><td>affiliate</td><td class="ok">yes</td></tr></tbody></table></div><p><a class="dl" href="files/test-log.json" download>test-log.json</a>: the capture format.</p>
+
+    <h3>Checked in the first hour on your account</h3>
+    <ol class="steps">
+      <li><b>Custom domain connected.</b> Embed Code sections and Tag Manager both need it.</li>
+      <li><b>An embed block renders as written.</b> One test block confirms Payhip prints the markup and script into the page, and whether its theme container narrows the blocks.</li>
+      <li><b>Tag Manager on checkout and the order page.</b> If it loads there, the TikTok pixel sees the purchase. If not, we talk before going further: the fallback is TikTok's Events API through Zapier.</li>
+      <li><b>Theme rules marked !important.</b> The scoping beats normal theme rules, not !important ones; I search the live theme's stylesheet for them.</li>
+      <li><b>The sticky bar stays pinned.</b> A fixed bar breaks inside a transformed container; checked on a real phone.</li>
+      <li><b>PDF stamping, download limit and checkout redirect settings.</b> Stamping off unless you want it; redirect off, because it stops instant downloads.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== NOTES ===================== -->
+<section role="tabpanel" id="panel-notes" aria-labelledby="tab-notes" hidden>
+  <div class="wrap">
+    <h2 class="lede">Engineer's notes</h2>
+    <div class="cols">
+      <div>
+        <h3>How this page works</h3>
+        <p>Fizz &amp; Fibs, Little Fib Co., its prices, cards, videos and PDFs are invented for this page. The sales page on the first tab is built the way it would go into Payhip: three embed blocks and two native sections inside a plain stand-in theme. The blocks' styles are generated from one source and scoped by a build step; the same files are offered as paste-ready blocks. Checks run in Node (scoping, buttons, stamp zone, setup, events) and in Chromium (design sizes, theme-proofing, phone load, accessibility).</p>
+        <h3>Decisions</h3>
+        <ul class="plain">
+          <li>Embed blocks only where the design must hold exactly; Payhip's own sections for the video with sound and the questions, so you can edit them in the store builder.</li>
+          <li>Two products rather than variants: cleaner checkout links, pixel IDs, coupons and commissions per edition.</li>
+          <li>The looping hero video is silent and self-hosted, so phones autoplay it inline; the round with sound plays only when tapped.</li>
+          <li>Buy buttons stay on your domain and open checkout in the same view.</li>
+          <li>PDF stamping off by default; if you want it, the sheets keep the top-left corner clear.</li>
+          <li>No checkout redirect, because it stops instant downloads.</li>
+        </ul>
+        <h3>Open questions for you</h3>
+        <ul class="plain">
+          <li>Is a custom domain already connected to your Payhip store?</li>
+          <li>Where will the videos and images live: a video host, or your Payhip store's own image uploads?</li>
+          <li>Are the design's fonts free web fonts (Google Fonts) or licensed ones?</li>
+          <li>Do you want PDF stamping on?</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Measured</h3>
+        <ul class="plain measured"><li>Built to the design: 87 of 87 measurements within 1 px at 390 and 1360 px.</li><li>Theme-proof: under a heavy theme, 0 of 1452 style values in the embed blocks changed; the unscoped copy changed 45.</li><li>Phone (390 px, throttled 4G, 4x slower CPU): largest content painted in 0.9 s; 370 KB transferred; 9 of 9 block buttons and links at least 44 px tall.</li><li>Buy buttons: 8 of 8 open their own edition's checkout on the store domain; 7 of 7 planted link mistakes caught.</li><li>PDF stamp zone: 0 of 6048 stamp boxes touch print content on the 6 sample pages; on an edge-to-edge sheet 882 of 1008 do.</li><li>Setup sheet: passes; 11 of 11 planted setup mistakes caught.</li><li>Pixel and delivery checks: 9 of 9 planted faults caught; the example capture passes for 8 of 8 orders.</li><li>Browser: axe 4.14.1, 22 views at 1360 and 390 px in light and dark, 0 violations; 18 of 18 functional checks pass.</li></ul>
+        <h3>Not measured</h3>
+        <ul class="plain">
+          <li>Your design file, copy, artwork or videos: everything here is invented and labelled.</li>
+          <li>A real Payhip store: checkout, download, coupons, affiliates and pixels were not run against Payhip, Meta or TikTok. The launch tests do that on your account.</li>
+          <li>Instagram's and TikTok's in-app browsers: the phone numbers come from Chromium with throttling, not from those apps.</li>
+          <li>The exact size and position of Payhip's PDF stamp: the sweep covers a range, and one test purchase confirms it.</li>
+          <li>Legal or tax questions (GST, consumer law, affiliate disclosure): not covered here.</li>
+        </ul>
+      </div>
+    </div>
+    <h3>What was run</h3>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Commands and their results"><table><caption>Commands and their results</caption><thead><tr><th scope="col">Check</th><th scope="col">Result</th><th scope="col">Command</th></tr></thead><tbody><tr><th scope="row">Scoping of the embed blocks</th><td>14 of 14 pass</td><td>node tests/scope.mjs</td></tr><tr><th scope="row">Buy buttons</th><td>3 of 3 pass</td><td>node tests/links.mjs</td></tr><tr><th scope="row">PDF stamp zone</th><td>4 of 4 pass</td><td>node tests/stamp.mjs</td></tr><tr><th scope="row">Pixel and delivery checks</th><td>3 of 3 pass</td><td>node tests/events.mjs</td></tr><tr><th scope="row">Payhip setup sheet</th><td>2 of 2 pass</td><td>node tests/setup.mjs</td></tr><tr><th scope="row">Browser checks</th><td>18 of 18 pass, 0 axe violations</td><td>node tools/site_qa.mjs</td></tr></tbody></table></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Browser checks (Playwright and axe-core, served with the production headers)"><table><caption>Browser checks (Playwright and axe-core, served with the production headers)</caption><thead><tr><th scope="col">Check</th><th scope="col">Result</th></tr></thead><tbody><tr><th scope="row">axe-core WCAG 2.1 A and AA</th><td>0 violations in 22 views (1360 and 390 px, light and dark, every tab, build map and heavy theme on)</td></tr><tr><th scope="row">Horizontal overflow</th><td>none</td></tr><tr><th scope="row">Console and page errors (including CSP)</th><td>none</td></tr><tr><th scope="row">Local links and downloads</th><td>29 checked, 0 broken</td></tr><tr><th scope="row">Headers: CSP, noindex and Permissions-Policy are served</th><td class="ok">pass</td></tr><tr><th scope="row">Tabs: arrow keys, Home and End move between panels</th><td class="ok">pass</td></tr><tr><th scope="row">Heavy theme: both toggle buttons report the same state</th><td class="ok">pass</td></tr><tr><th scope="row">Theme-proof: no style value in the embed blocks changes under the heavy theme</th><td class="ok">pass</td></tr><tr><th scope="row">Negative control: the unscoped copy changes under the heavy theme</th><td class="ok">pass</td></tr><tr><th scope="row">The heavy theme does reach Payhip's native sections</th><td class="ok">pass</td></tr><tr><th scope="row">Build map: all five sections labelled (three embed blocks, two native sections)</th><td class="ok">pass</td></tr><tr><th scope="row">Links, media and downloads all load; downloads come as attachments</th><td class="ok">pass</td></tr><tr><th scope="row">Paste-ready hero block carries the same scoped CSS as this page, plus its markup and script</th><td class="ok">pass</td></tr><tr><th scope="row">Hero video: autoplay, muted and playsinline set, and playing inline</th><td class="ok">pass</td></tr><tr><th scope="row">Hero video: pause and resume from the keyboard</th><td class="ok">pass</td></tr><tr><th scope="row">Sticky buy bar: hidden over the hero, shows past it, hides over the edition buttons and the last call</th><td class="ok">pass</td></tr><tr><th scope="row">Every button and link in the blocks is at least 44 px tall and wide</th><td class="ok">pass</td></tr><tr><th scope="row">Reduced motion preferred: the hero video does not start</th><td class="ok">pass</td></tr><tr><th scope="row">Throttled phone: largest content painted within 2.5 s</th><td class="ok">pass</td></tr><tr><th scope="row">Deep link #tests opens the Launch tests tab</th><td class="ok">pass</td></tr><tr><th scope="row">Design: every measurement within tolerance at 390 and 1360 px</th><td class="ok">pass</td></tr><tr><th scope="row">Design: still within tolerance with the heavy theme on</th><td class="ok">pass</td></tr></tbody></table></div>
+    <h3>Files</h3>
+    <ul class="plain files"><li><a class="dl" href="files/payhip-embed-hero.html" download>payhip-embed-hero.html</a>: Hero</li><li><a class="dl" href="files/payhip-embed-editions.html" download>payhip-embed-editions.html</a>: How it plays, editions, bonus</li><li><a class="dl" href="files/payhip-embed-cta.html" download>payhip-embed-cta.html</a>: Last call and sticky buy bar</li><li><a class="dl" href="files/payhip-setup.json" download>payhip-setup.json</a>: products, files, coupons, affiliates, pixels, settings</li><li><a class="dl" href="files/design-spec.json" download>design-spec.json</a>: the design sizes the page is measured against</li><li><a class="dl" href="files/test-log.json" download>test-log.json</a>: launch test capture format</li><li><a class="dl" href="files/results.json" download>results.json</a>: every number on this page</li></ul>
+    <h3>Sources for the platform rules</h3>
+    <ul class="plain sources">
+      <li><a href="https://help.payhip.com/article/268-embed-code-on-your-payhip-store" rel="noopener noreferrer">Payhip: Embed code on your store</a> (custom domain required)</li>
+      <li><a href="https://help.payhip.com/article/304-google-tag-manager" rel="noopener noreferrer">Payhip: Google Tag Manager</a> (custom domain required)</li>
+      <li><a href="https://help.payhip.com/article/92-facebook-pixel" rel="noopener noreferrer">Payhip: Meta pixel</a> (ViewContent, InitiateCheckout, Purchase)</li>
+      <li><a href="https://help.payhip.com/article/79-protecting-your-products" rel="noopener noreferrer">Payhip: Protect your products</a> (PDF stamping, top left of every page)</li>
+      <li><a href="https://help.payhip.com/article/97-checkout-redirect" rel="noopener noreferrer">Payhip: Checkout redirect</a> (no instant download)</li>
+      <li><a href="https://help.payhip.com/article/126-direct-checkout-link" rel="noopener noreferrer">Payhip: Direct checkout link</a></li>
+      <li><a href="https://help.payhip.com/article/95-affiliates" rel="noopener noreferrer">Payhip: Affiliates</a> and <a href="https://help.payhip.com/article/88-coupons" rel="noopener noreferrer">Coupons</a></li>
+      <li><a href="https://webkit.org/blog/6784/new-video-policies-for-ios/" rel="noopener noreferrer">WebKit: video policies for iOS</a> (muted and playsinline)</li>
+      <li><a href="https://ads.tiktok.com/help/article/how-to-adopt-tiktoks-updated-standard-events" rel="noopener noreferrer">TikTok: updated standard events</a> (Purchase replaces CompletePayment)</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Fizz &amp; Fibs and Little Fib Co. are fictional. Names, prices, cards, videos and PDFs are invented for this demo.</p>
+    <p class="by">Prepared by Santiago</p>
+  </div>
+</footer>
+</body>
+</html>

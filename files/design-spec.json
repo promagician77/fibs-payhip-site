@@ -1,0 +1,192 @@
+{
+ "note": "Stands in for the approved design file: sizes in CSS pixels at the two widths the design was approved at. dx is the distance from the left edge of the block's content column. With your Figma file, these numbers come from its frames.",
+ "tolerancePx": 1,
+ "breakpoints": {
+  "390": [
+   {
+    "id": "hero-title",
+    "dx": 0,
+    "w": 350,
+    "fontSize": 44,
+    "lineHeight": 46
+   },
+   {
+    "id": "hero-lede",
+    "dx": 0,
+    "w": 350,
+    "fontSize": 18,
+    "lineHeight": 27
+   },
+   {
+    "id": "hero-buy-classic",
+    "dx": 0,
+    "w": 350,
+    "h": 56
+   },
+   {
+    "id": "hero-buy-hens",
+    "dx": 0,
+    "w": 350,
+    "h": 56
+   },
+   {
+    "id": "hero-video",
+    "dx": 67,
+    "w": 216,
+    "h": 384
+   },
+   {
+    "id": "h2-play",
+    "dx": 0,
+    "fontSize": 34,
+    "lineHeight": 38
+   },
+   {
+    "id": "edition-classic",
+    "dx": 0,
+    "w": 350
+   },
+   {
+    "id": "edition-hens",
+    "dx": 0,
+    "w": 350
+   },
+   {
+    "id": "edition-img-classic",
+    "dx": 23,
+    "w": 304,
+    "h": 304
+   },
+   {
+    "id": "edition-img-hens",
+    "dx": 23,
+    "w": 304,
+    "h": 304
+   },
+   {
+    "id": "edition-buy-classic",
+    "dx": 23,
+    "w": 304,
+    "h": 56
+   },
+   {
+    "id": "edition-buy-hens",
+    "dx": 23,
+    "w": 304,
+    "h": 56
+   },
+   {
+    "id": "bonus",
+    "dx": 0,
+    "w": 350
+   },
+   {
+    "id": "h2-cta",
+    "dx": 0,
+    "fontSize": 34,
+    "lineHeight": 38
+   },
+   {
+    "id": "cta-buy-classic",
+    "dx": 0,
+    "w": 350,
+    "h": 56
+   },
+   {
+    "id": "sticky",
+    "x": 0,
+    "wViewport": true,
+    "h": 72
+   }
+  ],
+  "1360": [
+   {
+    "id": "hero-title",
+    "dx": 0,
+    "w": 740,
+    "fontSize": 72,
+    "lineHeight": 72
+   },
+   {
+    "id": "hero-lede",
+    "dx": 0,
+    "w": 680,
+    "fontSize": 20,
+    "lineHeight": 30
+   },
+   {
+    "id": "hero-buy-classic",
+    "dx": 0,
+    "h": 60
+   },
+   {
+    "id": "hero-buy-hens",
+    "h": 60
+   },
+   {
+    "id": "hero-video",
+    "dx": 820,
+    "w": 300,
+    "h": 533.33
+   },
+   {
+    "id": "h2-play",
+    "dx": 0,
+    "fontSize": 48,
+    "lineHeight": 52
+   },
+   {
+    "id": "edition-classic",
+    "dx": 0,
+    "w": 540
+   },
+   {
+    "id": "edition-hens",
+    "dx": 580,
+    "w": 540
+   },
+   {
+    "id": "edition-img-classic",
+    "dx": 35,
+    "w": 470,
+    "h": 470
+   },
+   {
+    "id": "edition-img-hens",
+    "dx": 615,
+    "w": 470,
+    "h": 470
+   },
+   {
+    "id": "edition-buy-classic",
+    "dx": 35,
+    "w": 470,
+    "h": 60
+   },
+   {
+    "id": "edition-buy-hens",
+    "dx": 615,
+    "w": 470,
+    "h": 60
+   },
+   {
+    "id": "bonus",
+    "dx": 0,
+    "w": 1120
+   },
+   {
+    "id": "h2-cta",
+    "fontSize": 48,
+    "lineHeight": 52
+   },
+   {
+    "id": "cta-buy-classic",
+    "h": 60
+   },
+   {
+    "id": "sticky",
+    "hidden": true
+   }
+  ]
+ }
+}

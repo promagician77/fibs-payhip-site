@@ -1,0 +1,85 @@
+<!-- Fizz & Fibs: Last call and sticky buy bar. Paste into a Payhip Embed Code section (Payhip needs a custom domain for these). -->
+<!-- Generated from the build: edit the sources, not this file. Replace YOUR-MEDIA-HOST once the files have a home. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Shrikhand&display=swap">
+<style>
+/* scoped to #fzf-cta: generated, do not edit by hand */
+#fzf-cta#fzf-cta, #fzf-cta#fzf-cta :where(*), #fzf-cta#fzf-cta :where(*)::before, #fzf-cta#fzf-cta :where(*)::after { all: revert; box-sizing: border-box; }
+#fzf-cta#fzf-cta { --fz-lemon: #ffe45c; --fz-cherry: #d81f3c; --fz-cherry-dk: #b0142f; --fz-wine: #3a0d1f; --fz-gum: #ffb3cf; --fz-mint: #d6f0e4; --fz-white: #ffffff;
+  display: block; position: relative; font: 400 17px/1.55 "Outfit", system-ui, sans-serif; color: var(--fz-wine); background: var(--fz-lemon);
+  letter-spacing: normal; word-spacing: normal; text-transform: none; text-align: left; text-indent: 0; font-style: normal; white-space: normal; text-shadow: none;
+  -webkit-text-size-adjust: 100%; -webkit-font-smoothing: antialiased; }
+#fzf-cta#fzf-cta .fz-wrap { display: block; width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+#fzf-cta#fzf-cta .fz-h2 { display: block; font: 400 34px/38px "Shrikhand", Georgia, serif; margin: 0 0 20px; color: inherit; }
+#fzf-cta#fzf-cta .fz-btn { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 24px; border: 3px solid var(--fz-wine); border-radius: 999px; font: 800 18px/1.15 "Outfit", system-ui, sans-serif; text-decoration: none; text-align: center; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+#fzf-cta#fzf-cta .fz-btn-primary { background: var(--fz-cherry); color: var(--fz-white); }
+#fzf-cta#fzf-cta .fz-btn-primary:hover { background: var(--fz-cherry-dk); }
+#fzf-cta#fzf-cta .fz-btn-secondary { background: var(--fz-white); color: var(--fz-wine); }
+#fzf-cta#fzf-cta .fz-btn-secondary:hover { background: var(--fz-gum); }
+#fzf-cta#fzf-cta .fz-btn:focus-visible { outline: 3px solid var(--fz-wine); outline-offset: 3px; }
+#fzf-cta#fzf-cta .fz-cta-row { display: grid; gap: 12px; }
+@media (min-width: 900px) {
+  #fzf-cta#fzf-cta .fz-h2 { font-size: 48px; line-height: 52px; margin-bottom: 28px; }
+  #fzf-cta#fzf-cta .fz-btn { min-height: 60px; font-size: 19px; padding: 0 30px; }
+}
+#fzf-cta#fzf-cta { padding: 56px 0 64px; background: var(--fz-wine); color: var(--fz-white); text-align: center; }
+#fzf-cta#fzf-cta .fz-h2 { color: var(--fz-lemon); }
+#fzf-cta#fzf-cta .fz-cta-row { max-width: 520px; margin: 0 auto; }
+#fzf-cta#fzf-cta .fz-btn-secondary { border-color: var(--fz-white); }
+#fzf-cta#fzf-cta .fz-btn:focus-visible { outline-color: var(--fz-lemon); }
+#fzf-cta#fzf-cta .fz-sticky { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); background: var(--fz-wine); text-align: center; transform: translateY(110%); visibility: hidden; transition: transform 0.2s ease, visibility 0.2s; }
+#fzf-cta#fzf-cta .fz-sticky.is-on { transform: none; visibility: visible; }
+#fzf-cta#fzf-cta .fz-sticky .fz-btn { min-height: 56px; padding: 0 10px; font-size: 16px; }
+@media (min-width: 900px) {
+  #fzf-cta#fzf-cta .fz-cta-row { grid-auto-flow: column; justify-content: center; max-width: none; gap: 16px; }
+  #fzf-cta#fzf-cta .fz-sticky { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #fzf-cta#fzf-cta .fz-sticky { transition: none; }
+}
+</style>
+<div id="fzf-cta" class="fz" data-block="Embed Code section: last call and sticky buy bar">
+  <div class="fz-wrap">
+    <h2 class="fz-h2" data-spec="h2-cta">Your next party, sorted by tonight.</h2>
+    <div class="fz-cta-row" data-sticky-watch>
+      <a class="fz-btn fz-btn-primary fz-buy" data-edition="classic" data-spec="cta-buy-classic" href="https://shop.littlefib.example/buy?link=FzCl8">Buy the Classic edition, A$19</a>
+      <a class="fz-btn fz-btn-secondary fz-buy" data-edition="hens" href="https://shop.littlefib.example/buy?link=FzHn4">Buy the Hens edition, A$24</a>
+    </div>
+  </div>
+  <div class="fz-sticky" data-spec="sticky" role="region" aria-label="Buy Fizz and Fibs">
+    <a class="fz-btn fz-btn-primary fz-buy" data-edition="classic" href="https://shop.littlefib.example/buy?link=FzCl8">Classic, A$19</a>
+    <a class="fz-btn fz-btn-secondary fz-buy" data-edition="hens" href="https://shop.littlefib.example/buy?link=FzHn4">Hens, A$24</a>
+  </div>
+</div>
+<script>
+/* Fizz & Fibs embed script: pause control for the hero video, and the sticky buy bar on phones.
+   Pasted inside the hero and last-call embed blocks; safe to load twice. */
+(function () {
+  if (window.__fzBlocks) return; window.__fzBlocks = true;
+  function ready(fn) { if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
+  ready(function () {
+    var hero = document.getElementById('fzf-hero');
+    if (hero) {
+      var v = hero.querySelector('.fz-video'), b = hero.querySelector('.fz-pause');
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function sync() { var paused = v.paused; b.textContent = paused ? 'Play' : 'Pause'; b.setAttribute('aria-pressed', String(paused)); b.setAttribute('aria-label', paused ? 'Play the video' : 'Pause the video'); }
+      if (reduce) { v.removeAttribute('autoplay'); v.pause(); }
+      b.addEventListener('click', function () { if (v.paused) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.pause(); });
+      v.addEventListener('play', sync); v.addEventListener('pause', sync); sync();
+    }
+    var bar = document.querySelector('#fzf-cta .fz-sticky');
+    var rows = Array.prototype.slice.call(document.querySelectorAll('[data-sticky-watch], #fzf-editions .fz-ed .fz-buy'));
+    if (!bar || !rows.length || !('IntersectionObserver' in window)) return;
+    var seen = new Map();
+    var heroRow = rows[0];
+    function update() {
+      var anyVisible = false; seen.forEach(function (v) { if (v) anyVisible = true; });
+      var pastHero = heroRow.getBoundingClientRect().bottom < 0;
+      var on = pastHero && !anyVisible;
+      bar.classList.toggle('is-on', on);
+    }
+    var io = new IntersectionObserver(function (entries) { entries.forEach(function (e) { seen.set(e.target, e.isIntersecting); }); update(); });
+    rows.forEach(function (r) { io.observe(r); });
+    window.addEventListener('scroll', update, { passive: true });
+  });
+})();
+</script>

@@ -1,0 +1,15 @@
+/* A deliberately heavy store theme: the kind of rules themes ship for their own pages.
+   Element, class, attribute and id selectors; no !important. */
+.store h1, .store h2, .store h3 { font-family: Georgia, "Times New Roman", serif; text-transform: uppercase; letter-spacing: 0.08em; margin: 1.4em 0 0.4em; color: #222222; font-size: 26px; line-height: 1.1; }
+#store-main h2, #twin h3 { font-size: 22px; font-weight: 400; }
+.store p { margin: 0 0 1.4em; line-height: 2; color: #4a4a4a; font-size: 15px; }
+.store a { color: #0645ad; text-decoration: underline wavy; padding: 2px 4px; }
+.store img, .store video { max-width: 80%; border-radius: 0; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); padding: 6px; background: #ffffff; }
+.store ul, .store ol { list-style: square; padding-left: 3em; margin: 1em 0; }
+.store li { margin-bottom: 0.8em; }
+.store [class*="btn"] { border-radius: 0; background: #111111; color: #ffff00; min-height: 0; padding: 8px 12px; }
+.store div, .store article, .store figure { line-height: 2; }
+.store figure { margin: 2em; }
+.store button { font-family: "Courier New", monospace; border-radius: 0; }
+.store * { letter-spacing: 0.02em; }
+.store small, .store b { font-size: 12px; }

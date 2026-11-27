@@ -1,0 +1,607 @@
+{
+ "note": "Example capture of a passing run of the launch tests, written for this demo: not from a live store. On launch day the same file is filled from Meta Pixel Helper, TikTok Pixel Helper and the Payhip order list.",
+ "tests": [
+  {
+   "test": "T1",
+   "device": "iPhone, Instagram in-app browser",
+   "order": {
+    "id": "TEST-T1",
+    "edition": "classic",
+    "price": 19,
+    "paid": 19,
+    "currency": "AUD",
+    "coupon": null,
+    "affiliate": null,
+    "files": [
+     "fizz-fibs-classic.pdf",
+     "fizz-fibs-bonus-invites-and-scores.pdf"
+    ]
+   },
+   "events": [
+    {
+     "platform": "meta",
+     "name": "ViewContent",
+     "event_id": "TEST-T1-meta-vc",
+     "content_ids": [
+      "FzCl8"
+     ]
+    },
+    {
+     "platform": "meta",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T1-meta-ic",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 19,
+     "currency": "AUD"
+    },
+    {
+     "platform": "meta",
+     "name": "Purchase",
+     "event_id": "TEST-T1-meta-pu",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 19,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "ViewContent",
+     "event_id": "TEST-T1-tiktok-vc",
+     "content_ids": [
+      "FzCl8"
+     ]
+    },
+    {
+     "platform": "tiktok",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T1-tiktok-ic",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 19,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "Purchase",
+     "event_id": "TEST-T1-tiktok-pu",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 19,
+     "currency": "AUD"
+    }
+   ]
+  },
+  {
+   "test": "T2",
+   "device": "iPhone, TikTok in-app browser",
+   "order": {
+    "id": "TEST-T2",
+    "edition": "hens",
+    "price": 24,
+    "paid": 24,
+    "currency": "AUD",
+    "coupon": null,
+    "affiliate": null,
+    "files": [
+     "fizz-fibs-hens.pdf",
+     "fizz-fibs-bonus-invites-and-scores.pdf"
+    ]
+   },
+   "events": [
+    {
+     "platform": "meta",
+     "name": "ViewContent",
+     "event_id": "TEST-T2-meta-vc",
+     "content_ids": [
+      "FzHn4"
+     ]
+    },
+    {
+     "platform": "meta",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T2-meta-ic",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 24,
+     "currency": "AUD"
+    },
+    {
+     "platform": "meta",
+     "name": "Purchase",
+     "event_id": "TEST-T2-meta-pu",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 24,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "ViewContent",
+     "event_id": "TEST-T2-tiktok-vc",
+     "content_ids": [
+      "FzHn4"
+     ]
+    },
+    {
+     "platform": "tiktok",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T2-tiktok-ic",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 24,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "Purchase",
+     "event_id": "TEST-T2-tiktok-pu",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 24,
+     "currency": "AUD"
+    }
+   ]
+  },
+  {
+   "test": "T3",
+   "device": "iPhone, Safari",
+   "order": {
+    "id": "TEST-T3",
+    "edition": "hens",
+    "price": 24,
+    "paid": 19,
+    "currency": "AUD",
+    "coupon": "HENSNIGHT5",
+    "affiliate": null,
+    "files": [
+     "fizz-fibs-hens.pdf",
+     "fizz-fibs-bonus-invites-and-scores.pdf"
+    ]
+   },
+   "events": [
+    {
+     "platform": "meta",
+     "name": "ViewContent",
+     "event_id": "TEST-T3-meta-vc",
+     "content_ids": [
+      "FzHn4"
+     ]
+    },
+    {
+     "platform": "meta",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T3-meta-ic",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 19,
+     "currency": "AUD"
+    },
+    {
+     "platform": "meta",
+     "name": "Purchase",
+     "event_id": "TEST-T3-meta-pu",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 19,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "ViewContent",
+     "event_id": "TEST-T3-tiktok-vc",
+     "content_ids": [
+      "FzHn4"
+     ]
+    },
+    {
+     "platform": "tiktok",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T3-tiktok-ic",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 19,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "Purchase",
+     "event_id": "TEST-T3-tiktok-pu",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 19,
+     "currency": "AUD"
+    }
+   ]
+  },
+  {
+   "test": "T4",
+   "device": "Android, Instagram in-app browser",
+   "order": {
+    "id": "TEST-T4",
+    "edition": "classic",
+    "price": 19,
+    "paid": 17.1,
+    "currency": "AUD",
+    "coupon": "FIBFRIENDS",
+    "affiliate": null,
+    "files": [
+     "fizz-fibs-classic.pdf",
+     "fizz-fibs-bonus-invites-and-scores.pdf"
+    ]
+   },
+   "events": [
+    {
+     "platform": "meta",
+     "name": "ViewContent",
+     "event_id": "TEST-T4-meta-vc",
+     "content_ids": [
+      "FzCl8"
+     ]
+    },
+    {
+     "platform": "meta",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T4-meta-ic",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 17.1,
+     "currency": "AUD"
+    },
+    {
+     "platform": "meta",
+     "name": "Purchase",
+     "event_id": "TEST-T4-meta-pu",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 17.1,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "ViewContent",
+     "event_id": "TEST-T4-tiktok-vc",
+     "content_ids": [
+      "FzCl8"
+     ]
+    },
+    {
+     "platform": "tiktok",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T4-tiktok-ic",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 17.1,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "Purchase",
+     "event_id": "TEST-T4-tiktok-pu",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 17.1,
+     "currency": "AUD"
+    }
+   ]
+  },
+  {
+   "test": "T5",
+   "device": "Android, TikTok in-app browser",
+   "order": {
+    "id": "TEST-T5",
+    "edition": "classic",
+    "price": 19,
+    "paid": 19,
+    "currency": "AUD",
+    "coupon": null,
+    "affiliate": "aff-test-01",
+    "files": [
+     "fizz-fibs-classic.pdf",
+     "fizz-fibs-bonus-invites-and-scores.pdf"
+    ],
+    "affiliateCredited": true
+   },
+   "events": [
+    {
+     "platform": "meta",
+     "name": "ViewContent",
+     "event_id": "TEST-T5-meta-vc",
+     "content_ids": [
+      "FzCl8"
+     ]
+    },
+    {
+     "platform": "meta",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T5-meta-ic",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 19,
+     "currency": "AUD"
+    },
+    {
+     "platform": "meta",
+     "name": "Purchase",
+     "event_id": "TEST-T5-meta-pu",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 19,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "ViewContent",
+     "event_id": "TEST-T5-tiktok-vc",
+     "content_ids": [
+      "FzCl8"
+     ]
+    },
+    {
+     "platform": "tiktok",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T5-tiktok-ic",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 19,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "Purchase",
+     "event_id": "TEST-T5-tiktok-pu",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 19,
+     "currency": "AUD"
+    }
+   ]
+  },
+  {
+   "test": "T6",
+   "device": "Android, Chrome",
+   "order": {
+    "id": "TEST-T6",
+    "edition": "hens",
+    "price": 24,
+    "paid": 24,
+    "currency": "AUD",
+    "coupon": null,
+    "affiliate": null,
+    "files": [
+     "fizz-fibs-hens.pdf",
+     "fizz-fibs-bonus-invites-and-scores.pdf"
+    ]
+   },
+   "events": [
+    {
+     "platform": "meta",
+     "name": "ViewContent",
+     "event_id": "TEST-T6-meta-vc",
+     "content_ids": [
+      "FzHn4"
+     ]
+    },
+    {
+     "platform": "meta",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T6-meta-ic",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 24,
+     "currency": "AUD"
+    },
+    {
+     "platform": "meta",
+     "name": "Purchase",
+     "event_id": "TEST-T6-meta-pu",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 24,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "ViewContent",
+     "event_id": "TEST-T6-tiktok-vc",
+     "content_ids": [
+      "FzHn4"
+     ]
+    },
+    {
+     "platform": "tiktok",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T6-tiktok-ic",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 24,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "Purchase",
+     "event_id": "TEST-T6-tiktok-pu",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 24,
+     "currency": "AUD"
+    }
+   ]
+  },
+  {
+   "test": "T7",
+   "device": "Desktop, Chrome",
+   "order": {
+    "id": "TEST-T7",
+    "edition": "classic",
+    "price": 19,
+    "paid": 0,
+    "currency": "AUD",
+    "coupon": "LAUNCHTEST",
+    "affiliate": null,
+    "files": [
+     "fizz-fibs-classic.pdf",
+     "fizz-fibs-bonus-invites-and-scores.pdf"
+    ]
+   },
+   "events": [
+    {
+     "platform": "meta",
+     "name": "ViewContent",
+     "event_id": "TEST-T7-meta-vc",
+     "content_ids": [
+      "FzCl8"
+     ]
+    },
+    {
+     "platform": "meta",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T7-meta-ic",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 0,
+     "currency": "AUD"
+    },
+    {
+     "platform": "meta",
+     "name": "Purchase",
+     "event_id": "TEST-T7-meta-pu",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 0,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "ViewContent",
+     "event_id": "TEST-T7-tiktok-vc",
+     "content_ids": [
+      "FzCl8"
+     ]
+    },
+    {
+     "platform": "tiktok",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T7-tiktok-ic",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 0,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "Purchase",
+     "event_id": "TEST-T7-tiktok-pu",
+     "content_ids": [
+      "FzCl8"
+     ],
+     "value": 0,
+     "currency": "AUD"
+    }
+   ]
+  },
+  {
+   "test": "T8",
+   "device": "Desktop, Safari",
+   "order": {
+    "id": "TEST-T8",
+    "edition": "hens",
+    "price": 24,
+    "paid": 21.6,
+    "currency": "AUD",
+    "coupon": "FIBFRIENDS",
+    "affiliate": "aff-test-01",
+    "files": [
+     "fizz-fibs-hens.pdf",
+     "fizz-fibs-bonus-invites-and-scores.pdf"
+    ],
+    "affiliateCredited": true
+   },
+   "events": [
+    {
+     "platform": "meta",
+     "name": "ViewContent",
+     "event_id": "TEST-T8-meta-vc",
+     "content_ids": [
+      "FzHn4"
+     ]
+    },
+    {
+     "platform": "meta",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T8-meta-ic",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 21.6,
+     "currency": "AUD"
+    },
+    {
+     "platform": "meta",
+     "name": "Purchase",
+     "event_id": "TEST-T8-meta-pu",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 21.6,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "ViewContent",
+     "event_id": "TEST-T8-tiktok-vc",
+     "content_ids": [
+      "FzHn4"
+     ]
+    },
+    {
+     "platform": "tiktok",
+     "name": "InitiateCheckout",
+     "event_id": "TEST-T8-tiktok-ic",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 21.6,
+     "currency": "AUD"
+    },
+    {
+     "platform": "tiktok",
+     "name": "Purchase",
+     "event_id": "TEST-T8-tiktok-pu",
+     "content_ids": [
+      "FzHn4"
+     ],
+     "value": 21.6,
+     "currency": "AUD"
+    }
+   ]
+  }
+ ]
+}

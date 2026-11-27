@@ -1,0 +1,1462 @@
+{
+ "scope": {
+  "suite": "scope",
+  "passed": 14,
+  "total": 14,
+  "checks": [
+   {
+    "label": "fzf-hero: every selector is scoped to the block",
+    "ok": true,
+    "detail": []
+   },
+   {
+    "label": "fzf-hero: the block's root element carries the id",
+    "ok": true
+   },
+   {
+    "label": "fzf-hero: its CSS names no other block",
+    "ok": true
+   },
+   {
+    "label": "fzf-editions: every selector is scoped to the block",
+    "ok": true,
+    "detail": []
+   },
+   {
+    "label": "fzf-editions: the block's root element carries the id",
+    "ok": true
+   },
+   {
+    "label": "fzf-editions: its CSS names no other block",
+    "ok": true
+   },
+   {
+    "label": "fzf-cta: every selector is scoped to the block",
+    "ok": true,
+    "detail": []
+   },
+   {
+    "label": "fzf-cta: the block's root element carries the id",
+    "ok": true
+   },
+   {
+    "label": "fzf-cta: its CSS names no other block",
+    "ok": true
+   },
+   {
+    "label": "negative control: an unscoped stylesheet is caught (3 selectors and a bare keyframes name)",
+    "ok": true,
+    "detail": [
+     {
+      "rule": "unscoped selector",
+      "text": ".fz-btn"
+     },
+     {
+      "rule": "unscoped selector",
+      "text": "h2"
+     },
+     {
+      "rule": "unscoped selector",
+      "text": "body"
+     },
+     {
+      "rule": "keyframes name",
+      "text": "@keyframes pulse"
+     }
+    ]
+   },
+   {
+    "label": "negative control: @font-face inside a block is refused (fonts load once, outside the blocks)",
+    "ok": true
+   },
+   {
+    "label": "negative control: @import is refused or flagged",
+    "ok": true
+   },
+   {
+    "label": "the reset is the first rule and uses the doubled id",
+    "ok": true
+   },
+   {
+    "label": "media queries survive scoping",
+    "ok": true
+   }
+  ],
+  "blocks": [
+   {
+    "id": "fzf-hero",
+    "selectors": 33,
+    "bad": 0,
+    "bytes": 4072
+   },
+   {
+    "id": "fzf-editions",
+    "selectors": 41,
+    "bad": 0,
+    "bytes": 5052
+   },
+   {
+    "id": "fzf-cta",
+    "selectors": 27,
+    "bad": 0,
+    "bytes": 3221
+   }
+  ]
+ },
+ "links": {
+  "suite": "links",
+  "passed": 3,
+  "total": 3,
+  "checks": [
+   {
+    "label": "eight buy buttons on the page, four per edition",
+    "ok": true,
+    "detail": {
+     "classic": 4,
+     "hens": 4
+    }
+   },
+   {
+    "label": "every buy button opens its own edition's checkout on the store domain",
+    "ok": true,
+    "detail": []
+   },
+   {
+    "label": "every planted link mistake is caught by the right rule",
+    "ok": true,
+    "detail": []
+   }
+  ],
+  "buttons": [
+   {
+    "block": "fzf-hero",
+    "edition": "classic",
+    "text": "Buy the Classic edition, A$19",
+    "href": "https://shop.littlefib.example/buy?link=FzCl8"
+   },
+   {
+    "block": "fzf-hero",
+    "edition": "hens",
+    "text": "Buy the Hens edition, A$24",
+    "href": "https://shop.littlefib.example/buy?link=FzHn4"
+   },
+   {
+    "block": "fzf-editions",
+    "edition": "classic",
+    "text": "Buy the Classic edition",
+    "href": "https://shop.littlefib.example/buy?link=FzCl8"
+   },
+   {
+    "block": "fzf-editions",
+    "edition": "hens",
+    "text": "Buy the Hens edition",
+    "href": "https://shop.littlefib.example/buy?link=FzHn4"
+   },
+   {
+    "block": "fzf-cta",
+    "edition": "classic",
+    "text": "Buy the Classic edition, A$19",
+    "href": "https://shop.littlefib.example/buy?link=FzCl8"
+   },
+   {
+    "block": "fzf-cta",
+    "edition": "hens",
+    "text": "Buy the Hens edition, A$24",
+    "href": "https://shop.littlefib.example/buy?link=FzHn4"
+   },
+   {
+    "block": "fzf-cta",
+    "edition": "classic",
+    "text": "Classic, A$19",
+    "href": "https://shop.littlefib.example/buy?link=FzCl8"
+   },
+   {
+    "block": "fzf-cta",
+    "edition": "hens",
+    "text": "Hens, A$24",
+    "href": "https://shop.littlefib.example/buy?link=FzHn4"
+   }
+  ],
+  "negativeControls": [
+   {
+    "label": "links to the product page instead of checkout",
+    "rule": "checkout",
+    "caught": true
+   },
+   {
+    "label": "Classic button opens the Hens checkout",
+    "rule": "edition",
+    "caught": true
+   },
+   {
+    "label": "checkout on payhip.com instead of the store domain",
+    "rule": "domain",
+    "caught": true
+   },
+   {
+    "label": "http instead of https",
+    "rule": "https",
+    "caught": true
+   },
+   {
+    "label": "product key missing",
+    "rule": "key",
+    "caught": true
+   },
+   {
+    "label": "opens checkout in a new tab",
+    "rule": "same view",
+    "caught": true
+   },
+   {
+    "label": "button with no edition set",
+    "rule": "edition",
+    "caught": true
+   }
+  ]
+ },
+ "stamp": {
+  "suite": "stamp",
+  "passed": 4,
+  "total": 4,
+  "checks": [
+   {
+    "label": "every page of every PDF: no stamp in the sweep touches a card, a crop mark, text or the score grid",
+    "ok": true,
+    "detail": []
+   },
+   {
+    "label": "every page keeps the top-left corner (130 mm across) clear for 23 mm or more",
+    "ok": true,
+    "detail": [
+     23,
+     30,
+     23,
+     30,
+     30,
+     44
+    ]
+   },
+   {
+    "label": "negative control: an edge-to-edge sheet is touched by some stamps in the sweep",
+    "ok": true,
+    "detail": {
+     "cases": 1008,
+     "touching": 882,
+     "examples": [
+      {
+       "stamp": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 8
+       },
+       "touches": "crop"
+      },
+      {
+       "stamp": {
+        "x": 0,
+        "y": 0,
+        "w": 45,
+        "h": 8
+       },
+       "touches": "crop"
+      },
+      {
+       "stamp": {
+        "x": 0,
+        "y": 0,
+        "w": 60,
+        "h": 8
+       },
+       "touches": "crop"
+      }
+     ]
+    }
+   },
+   {
+    "label": "the sweep covers every combination",
+    "ok": true
+   }
+  ],
+  "sweep": {
+   "offsets": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "heights": [
+    4,
+    6,
+    8,
+    10
+   ],
+   "widths": [
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120
+   ]
+  },
+  "cases": 1008,
+  "pages": [
+   {
+    "file": "fizz-fibs-classic-sample.pdf",
+    "page": 1,
+    "cases": 1008,
+    "touching": 0,
+    "examples": [],
+    "clearTop": 23
+   },
+   {
+    "file": "fizz-fibs-classic-sample.pdf",
+    "page": 2,
+    "cases": 1008,
+    "touching": 0,
+    "examples": [],
+    "clearTop": 30
+   },
+   {
+    "file": "fizz-fibs-hens-sample.pdf",
+    "page": 1,
+    "cases": 1008,
+    "touching": 0,
+    "examples": [],
+    "clearTop": 23
+   },
+   {
+    "file": "fizz-fibs-hens-sample.pdf",
+    "page": 2,
+    "cases": 1008,
+    "touching": 0,
+    "examples": [],
+    "clearTop": 30
+   },
+   {
+    "file": "fizz-fibs-bonus-invites-and-scores.pdf",
+    "page": 1,
+    "cases": 1008,
+    "touching": 0,
+    "examples": [],
+    "clearTop": 30
+   },
+   {
+    "file": "fizz-fibs-bonus-invites-and-scores.pdf",
+    "page": 2,
+    "cases": 1008,
+    "touching": 0,
+    "examples": [],
+    "clearTop": 44
+   }
+  ],
+  "naive": {
+   "touching": 882,
+   "cases": 1008,
+   "clearTop": 6.5,
+   "examples": [
+    {
+     "stamp": {
+      "x": 0,
+      "y": 0,
+      "w": 30,
+      "h": 8
+     },
+     "touches": "crop"
+    },
+    {
+     "stamp": {
+      "x": 0,
+      "y": 0,
+      "w": 45,
+      "h": 8
+     },
+     "touches": "crop"
+    },
+    {
+     "stamp": {
+      "x": 0,
+      "y": 0,
+      "w": 60,
+      "h": 8
+     },
+     "touches": "crop"
+    }
+   ]
+  },
+  "band": 26
+ },
+ "events": {
+  "suite": "events",
+  "passed": 3,
+  "total": 3,
+  "checks": [
+   {
+    "label": "the example capture passes for all eight test orders",
+    "ok": true,
+    "detail": []
+   },
+   {
+    "label": "every planted tracking or delivery fault is caught by the right rule",
+    "ok": true,
+    "detail": []
+   },
+   {
+    "label": "TikTok's older event name (CompletePayment) is still accepted",
+    "ok": true
+   }
+  ],
+  "orders": [
+   {
+    "test": "T1",
+    "device": "iPhone, Instagram in-app browser",
+    "problems": []
+   },
+   {
+    "test": "T2",
+    "device": "iPhone, TikTok in-app browser",
+    "problems": []
+   },
+   {
+    "test": "T3",
+    "device": "iPhone, Safari",
+    "problems": []
+   },
+   {
+    "test": "T4",
+    "device": "Android, Instagram in-app browser",
+    "problems": []
+   },
+   {
+    "test": "T5",
+    "device": "Android, TikTok in-app browser",
+    "problems": []
+   },
+   {
+    "test": "T6",
+    "device": "Android, Chrome",
+    "problems": []
+   },
+   {
+    "test": "T7",
+    "device": "Desktop, Chrome",
+    "problems": []
+   },
+   {
+    "test": "T8",
+    "device": "Desktop, Safari",
+    "problems": []
+   }
+  ],
+  "negativeControls": [
+   {
+    "label": "Purchase sent twice (thank-you page refreshed)",
+    "rule": "duplicate purchase",
+    "caught": true
+   },
+   {
+    "label": "value before the coupon",
+    "rule": "value",
+    "caught": true
+   },
+   {
+    "label": "currency USD",
+    "rule": "currency",
+    "caught": true
+   },
+   {
+    "label": "no TikTok purchase (pixel not loaded on the order page)",
+    "rule": "missing purchase",
+    "caught": true
+   },
+   {
+    "label": "Hens product id on a Classic order",
+    "rule": "edition",
+    "caught": true
+   },
+   {
+    "label": "purchase with no checkout start",
+    "rule": "checkout start",
+    "caught": true
+   },
+   {
+    "label": "same event id twice",
+    "rule": "event id",
+    "caught": true
+   },
+   {
+    "label": "bonus file missing from the download page",
+    "rule": "files",
+    "caught": true
+   },
+   {
+    "label": "affiliate sale not credited",
+    "rule": "affiliate",
+    "caught": true
+   }
+  ]
+ },
+ "setup": {
+  "suite": "setup",
+  "passed": 2,
+  "total": 2,
+  "checks": [
+   {
+    "label": "the setup sheet passes every check",
+    "ok": true,
+    "detail": []
+   },
+   {
+    "label": "every planted setup mistake is caught by the right rule",
+    "ok": true,
+    "detail": []
+   }
+  ],
+  "negativeControls": [
+   {
+    "label": "store left on payhip.com (no custom domain)",
+    "rule": "custom domain",
+    "caught": true
+   },
+   {
+    "label": "bonus not attached to the Hens edition",
+    "rule": "bonus",
+    "caught": true
+   },
+   {
+    "label": "both editions deliver the same game file",
+    "rule": "files",
+    "caught": true
+   },
+   {
+    "label": "coupon in lower case with a space",
+    "rule": "coupon",
+    "caught": true
+   },
+   {
+    "label": "100% test code left with no usage limit",
+    "rule": "coupon",
+    "caught": true
+   },
+   {
+    "label": "coupon already expired",
+    "rule": "coupon",
+    "caught": true
+   },
+   {
+    "label": "no affiliate commission on the Hens edition",
+    "rule": "affiliate",
+    "caught": true
+   },
+   {
+    "label": "whole Meta snippet pasted instead of the pixel ID",
+    "rule": "meta pixel",
+    "caught": true
+   },
+   {
+    "label": "checkout redirect switched on",
+    "rule": "checkout redirect",
+    "caught": true
+   },
+   {
+    "label": "PDF stamping on with no clear band",
+    "rule": "pdf stamping",
+    "caught": true
+   },
+   {
+    "label": "currency left in USD",
+    "rule": "currency",
+    "caught": true
+   }
+  ]
+ },
+ "qa": {
+  "axe": "4.14.1",
+  "widths": [
+   1360,
+   390
+  ],
+  "views": 22,
+  "violations": 0,
+  "axeDetails": [],
+  "overflow": [],
+  "errors": [],
+  "links": {
+   "checked": 29,
+   "broken": []
+  },
+  "headers": {
+   "csp": true,
+   "robots": "noindex, nofollow",
+   "permissions": "microphone=(), camera=(), geolocation=(), payment=(), usb=()"
+  },
+  "checks": {
+   "headers: CSP, noindex and Permissions-Policy are served": true,
+   "tabs: arrow keys, Home and End move between panels": true,
+   "heavy theme: both toggle buttons report the same state": true,
+   "theme-proof: no style value in the embed blocks changes under the heavy theme": true,
+   "negative control: the unscoped copy changes under the heavy theme": true,
+   "the heavy theme does reach Payhip's native sections": true,
+   "build map: all five sections labelled (three embed blocks, two native sections)": true,
+   "links, media and downloads all load; downloads come as attachments": true,
+   "paste-ready hero block carries the same scoped CSS as this page, plus its markup and script": true,
+   "hero video: autoplay, muted and playsinline set, and playing inline": true,
+   "hero video: pause and resume from the keyboard": true,
+   "sticky buy bar: hidden over the hero, shows past it, hides over the edition buttons and the last call": true,
+   "every button and link in the blocks is at least 44 px tall and wide": true,
+   "reduced motion preferred: the hero video does not start": true,
+   "throttled phone: largest content painted within 2.5 s": true,
+   "deep link #tests opens the Launch tests tab": true,
+   "design: every measurement within tolerance at 390 and 1360 px": true,
+   "design: still within tolerance with the heavy theme on": true
+  },
+  "fidelity": {
+   "tolerance": 1,
+   "within": 87,
+   "total": 87,
+   "byBp": {
+    "390": {
+     "within": 48,
+     "total": 48
+    },
+    "1360": {
+     "within": 39,
+     "total": 39
+    }
+   },
+   "maxDiff": 0,
+   "items": [
+    {
+     "bp": 390,
+     "id": "hero-title",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-title",
+     "prop": "w",
+     "design": 350,
+     "built": 350,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-title",
+     "prop": "fontSize",
+     "design": 44,
+     "built": 44,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-title",
+     "prop": "lineHeight",
+     "design": 46,
+     "built": 46,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-lede",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-lede",
+     "prop": "w",
+     "design": 350,
+     "built": 350,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-lede",
+     "prop": "fontSize",
+     "design": 18,
+     "built": 18,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-lede",
+     "prop": "lineHeight",
+     "design": 27,
+     "built": 27,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-buy-classic",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-buy-classic",
+     "prop": "w",
+     "design": 350,
+     "built": 350,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-buy-classic",
+     "prop": "h",
+     "design": 56,
+     "built": 56,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-buy-hens",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-buy-hens",
+     "prop": "w",
+     "design": 350,
+     "built": 350,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-buy-hens",
+     "prop": "h",
+     "design": 56,
+     "built": 56,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-video",
+     "prop": "dx",
+     "design": 67,
+     "built": 67,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-video",
+     "prop": "w",
+     "design": 216,
+     "built": 216,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "hero-video",
+     "prop": "h",
+     "design": 384,
+     "built": 384,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "h2-play",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "h2-play",
+     "prop": "fontSize",
+     "design": 34,
+     "built": 34,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "h2-play",
+     "prop": "lineHeight",
+     "design": 38,
+     "built": 38,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-classic",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-classic",
+     "prop": "w",
+     "design": 350,
+     "built": 350,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-hens",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-hens",
+     "prop": "w",
+     "design": 350,
+     "built": 350,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-img-classic",
+     "prop": "dx",
+     "design": 23,
+     "built": 23,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-img-classic",
+     "prop": "w",
+     "design": 304,
+     "built": 304,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-img-classic",
+     "prop": "h",
+     "design": 304,
+     "built": 304,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-img-hens",
+     "prop": "dx",
+     "design": 23,
+     "built": 23,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-img-hens",
+     "prop": "w",
+     "design": 304,
+     "built": 304,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-img-hens",
+     "prop": "h",
+     "design": 304,
+     "built": 304,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-buy-classic",
+     "prop": "dx",
+     "design": 23,
+     "built": 23,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-buy-classic",
+     "prop": "w",
+     "design": 304,
+     "built": 304,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-buy-classic",
+     "prop": "h",
+     "design": 56,
+     "built": 56,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-buy-hens",
+     "prop": "dx",
+     "design": 23,
+     "built": 23,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-buy-hens",
+     "prop": "w",
+     "design": 304,
+     "built": 304,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "edition-buy-hens",
+     "prop": "h",
+     "design": 56,
+     "built": 56,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "bonus",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "bonus",
+     "prop": "w",
+     "design": 350,
+     "built": 350,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "h2-cta",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "h2-cta",
+     "prop": "fontSize",
+     "design": 34,
+     "built": 34,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "h2-cta",
+     "prop": "lineHeight",
+     "design": 38,
+     "built": 38,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "cta-buy-classic",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "cta-buy-classic",
+     "prop": "w",
+     "design": 350,
+     "built": 350,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "cta-buy-classic",
+     "prop": "h",
+     "design": 56,
+     "built": 56,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "sticky",
+     "prop": "x",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "sticky",
+     "prop": "h",
+     "design": 72,
+     "built": 72,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "sticky",
+     "prop": "w",
+     "design": 390,
+     "built": 390,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 390,
+     "id": "sticky",
+     "prop": "shown",
+     "design": "visible",
+     "built": "visible",
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "hero-title",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "hero-title",
+     "prop": "w",
+     "design": 740,
+     "built": 740,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "hero-title",
+     "prop": "fontSize",
+     "design": 72,
+     "built": 72,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "hero-title",
+     "prop": "lineHeight",
+     "design": 72,
+     "built": 72,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "hero-lede",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "hero-lede",
+     "prop": "w",
+     "design": 680,
+     "built": 680,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "hero-lede",
+     "prop": "fontSize",
+     "design": 20,
+     "built": 20,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "hero-lede",
+     "prop": "lineHeight",
+     "design": 30,
+     "built": 30,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "hero-buy-classic",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "hero-buy-classic",
+     "prop": "h",
+     "design": 60,
+     "built": 60,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "hero-buy-hens",
+     "prop": "h",
+     "design": 60,
+     "built": 60,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "hero-video",
+     "prop": "dx",
+     "design": 820,
+     "built": 820,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "hero-video",
+     "prop": "w",
+     "design": 300,
+     "built": 300,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "hero-video",
+     "prop": "h",
+     "design": 533.33,
+     "built": 533.33,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "h2-play",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "h2-play",
+     "prop": "fontSize",
+     "design": 48,
+     "built": 48,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "h2-play",
+     "prop": "lineHeight",
+     "design": 52,
+     "built": 52,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-classic",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-classic",
+     "prop": "w",
+     "design": 540,
+     "built": 540,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-hens",
+     "prop": "dx",
+     "design": 580,
+     "built": 580,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-hens",
+     "prop": "w",
+     "design": 540,
+     "built": 540,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-img-classic",
+     "prop": "dx",
+     "design": 35,
+     "built": 35,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-img-classic",
+     "prop": "w",
+     "design": 470,
+     "built": 470,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-img-classic",
+     "prop": "h",
+     "design": 470,
+     "built": 470,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-img-hens",
+     "prop": "dx",
+     "design": 615,
+     "built": 615,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-img-hens",
+     "prop": "w",
+     "design": 470,
+     "built": 470,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-img-hens",
+     "prop": "h",
+     "design": 470,
+     "built": 470,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-buy-classic",
+     "prop": "dx",
+     "design": 35,
+     "built": 35,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-buy-classic",
+     "prop": "w",
+     "design": 470,
+     "built": 470,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-buy-classic",
+     "prop": "h",
+     "design": 60,
+     "built": 60,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-buy-hens",
+     "prop": "dx",
+     "design": 615,
+     "built": 615,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-buy-hens",
+     "prop": "w",
+     "design": 470,
+     "built": 470,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "edition-buy-hens",
+     "prop": "h",
+     "design": 60,
+     "built": 60,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "bonus",
+     "prop": "dx",
+     "design": 0,
+     "built": 0,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "bonus",
+     "prop": "w",
+     "design": 1120,
+     "built": 1120,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "h2-cta",
+     "prop": "fontSize",
+     "design": 48,
+     "built": 48,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "h2-cta",
+     "prop": "lineHeight",
+     "design": 52,
+     "built": 52,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "cta-buy-classic",
+     "prop": "h",
+     "design": 60,
+     "built": 60,
+     "diff": 0,
+     "ok": true
+    },
+    {
+     "bp": 1360,
+     "id": "sticky",
+     "prop": "hidden",
+     "design": "hidden",
+     "built": "hidden",
+     "ok": true
+    }
+   ]
+  },
+  "isolation": {
+   "properties": 22,
+   "blocks": {
+    "elements": 66,
+    "values": 1452,
+    "changed": 0
+   },
+   "twin": {
+    "elements": 6,
+    "values": 132,
+    "changed": 45
+   },
+   "native": {
+    "elements": 24,
+    "values": 528,
+    "changed": 108
+   },
+   "fidelityUnderHeavy": {
+    "within": 39,
+    "total": 39
+   }
+  },
+  "mobile": {
+   "codec": "probably",
+   "video": {
+    "inline": true,
+    "pause": true,
+    "reducedMotion": true
+   },
+   "sticky": {
+    "ok": true,
+    "height": 72
+   },
+   "tap": {
+    "checked": 9,
+    "ok": 9
+   },
+   "overflow": false,
+   "lcpMs": 888,
+   "lcpElement": "p.lab-dek",
+   "bytes": 379238,
+   "requests": 19
+  },
+  "pass": true
+ }
+}

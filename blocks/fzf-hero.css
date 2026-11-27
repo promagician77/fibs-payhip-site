@@ -1,0 +1,38 @@
+/* scoped to #fzf-hero: generated, do not edit by hand */
+#fzf-hero#fzf-hero, #fzf-hero#fzf-hero :where(*), #fzf-hero#fzf-hero :where(*)::before, #fzf-hero#fzf-hero :where(*)::after { all: revert; box-sizing: border-box; }
+#fzf-hero#fzf-hero { --fz-lemon: #ffe45c; --fz-cherry: #d81f3c; --fz-cherry-dk: #b0142f; --fz-wine: #3a0d1f; --fz-gum: #ffb3cf; --fz-mint: #d6f0e4; --fz-white: #ffffff;
+  display: block; position: relative; font: 400 17px/1.55 "Outfit", system-ui, sans-serif; color: var(--fz-wine); background: var(--fz-lemon);
+  letter-spacing: normal; word-spacing: normal; text-transform: none; text-align: left; text-indent: 0; font-style: normal; white-space: normal; text-shadow: none;
+  -webkit-text-size-adjust: 100%; -webkit-font-smoothing: antialiased; }
+#fzf-hero#fzf-hero .fz-wrap { display: block; width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+#fzf-hero#fzf-hero .fz-h2 { display: block; font: 400 34px/38px "Shrikhand", Georgia, serif; margin: 0 0 20px; color: inherit; }
+#fzf-hero#fzf-hero .fz-btn { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 24px; border: 3px solid var(--fz-wine); border-radius: 999px; font: 800 18px/1.15 "Outfit", system-ui, sans-serif; text-decoration: none; text-align: center; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+#fzf-hero#fzf-hero .fz-btn-primary { background: var(--fz-cherry); color: var(--fz-white); }
+#fzf-hero#fzf-hero .fz-btn-primary:hover { background: var(--fz-cherry-dk); }
+#fzf-hero#fzf-hero .fz-btn-secondary { background: var(--fz-white); color: var(--fz-wine); }
+#fzf-hero#fzf-hero .fz-btn-secondary:hover { background: var(--fz-gum); }
+#fzf-hero#fzf-hero .fz-btn:focus-visible { outline: 3px solid var(--fz-wine); outline-offset: 3px; }
+#fzf-hero#fzf-hero .fz-cta-row { display: grid; gap: 12px; }
+@media (min-width: 900px) {
+  #fzf-hero#fzf-hero .fz-h2 { font-size: 48px; line-height: 52px; margin-bottom: 28px; }
+  #fzf-hero#fzf-hero .fz-btn { min-height: 60px; font-size: 19px; padding: 0 30px; }
+}
+#fzf-hero#fzf-hero { padding: 40px 0 48px; }
+#fzf-hero#fzf-hero .fz-hero-grid { display: grid; gap: 32px; }
+#fzf-hero#fzf-hero .fz-h1 { display: block; font: 400 44px/46px "Shrikhand", Georgia, serif; margin: 0 0 16px; color: inherit; }
+#fzf-hero#fzf-hero .fz-lede { display: block; font-size: 18px; line-height: 27px; margin: 0 0 24px; max-width: 34em; }
+#fzf-hero#fzf-hero .fz-trust { display: flex; flex-wrap: wrap; gap: 8px 18px; list-style: none; margin: 20px 0 0; padding: 0; font-weight: 600; font-size: 15px; line-height: 1.4; }
+#fzf-hero#fzf-hero .fz-trust li { display: flex; align-items: center; gap: 8px; }
+#fzf-hero#fzf-hero .fz-trust li::before { content: ""; display: block; width: 10px; height: 10px; border-radius: 3px; background: var(--fz-cherry); transform: rotate(12deg); }
+#fzf-hero#fzf-hero .fz-hero-media { display: block; position: relative; margin: 0; justify-self: center; width: 216px; }
+#fzf-hero#fzf-hero .fz-video { display: block; width: 100%; aspect-ratio: 9 / 16; height: auto; object-fit: cover; border: 4px solid var(--fz-wine); border-radius: 24px; background: var(--fz-gum); }
+#fzf-hero#fzf-hero .fz-pause { position: absolute; right: 12px; bottom: 12px; min-width: 64px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: var(--fz-wine); color: var(--fz-white); font: 600 15px/1 "Outfit", system-ui, sans-serif; cursor: pointer; }
+#fzf-hero#fzf-hero .fz-pause:focus-visible { outline: 3px solid var(--fz-white); outline-offset: 2px; }
+@media (min-width: 900px) {
+  #fzf-hero#fzf-hero { padding: 72px 0 80px; }
+  #fzf-hero#fzf-hero .fz-hero-grid { grid-template-columns: minmax(0, 1fr) 300px; gap: 80px; align-items: center; }
+  #fzf-hero#fzf-hero .fz-h1 { font-size: 72px; line-height: 72px; margin-bottom: 24px; }
+  #fzf-hero#fzf-hero .fz-lede { font-size: 20px; line-height: 30px; margin-bottom: 32px; }
+  #fzf-hero#fzf-hero .fz-cta-row { grid-auto-flow: column; justify-content: start; gap: 16px; }
+  #fzf-hero#fzf-hero .fz-hero-media { width: 300px; }
+}
